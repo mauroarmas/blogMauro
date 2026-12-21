@@ -5,8 +5,8 @@ import { randomUUID, createHash } from 'node:crypto';
 import { loadContent } from './content.mjs';
 import { renderCv } from './template.mjs';
 
-export async function generatePdf(options = {}) {
-  return generatePdfFromModel(await loadContent(options));
+export async function generatePdf(options = {}, context = {}) {
+  return generatePdfFromModel(await loadContent(options, context));
 }
 
 /** Renderiza un modelo ya capturado, sin volver a leer el contenido del perfil. */

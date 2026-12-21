@@ -22,16 +22,17 @@ export const stack = [
   { name: 'MongoDB, Redis', en: 'MongoDB, Redis', layer: 'datos', areas: ['desarrollo'] },
   { name: 'ChromaDB (Vector DB)', en: 'ChromaDB (Vector DB)', layer: 'datos', areas: ['desarrollo', 'ia'] },
   { name: 'Prisma, Hibernate/JPA, Flyway', en: 'Prisma, Hibernate/JPA, Flyway', layer: 'datos', areas: ['desarrollo'] },
+  { name: 'Power BI', en: 'Power BI', layer: 'datos', areas: ['datos'] },
 
   // Cloud & DevOps — Infraestructura
   { name: 'Proxmox VE, LXC', en: 'Proxmox VE, LXC', layer: 'cloud', areas: ['infraestructura'] },
   { name: 'Docker, OCI', en: 'Docker, OCI', layer: 'cloud', areas: ['infraestructura', 'desarrollo'] },
-  { name: 'AWS', en: 'AWS', layer: 'cloud', areas: ['infraestructura'] },
+  { name: 'AWS, GCP', en: 'AWS, GCP', layer: 'cloud', areas: ['infraestructura'] },
   { name: 'CI/CD, GitHub Actions, TrueNAS', en: 'CI/CD, GitHub Actions, TrueNAS', layer: 'cloud', areas: ['infraestructura', 'desarrollo'] },
 
   // Redes & Sistemas — Infraestructura
-  { name: 'Redes TCP/IP, SDN', en: 'TCP/IP Networking, SDN', layer: 'redes', areas: ['infraestructura'] },
-  { name: 'Administración de Sistemas Linux', en: 'Linux System Administration', layer: 'redes', areas: ['infraestructura'] },
+  { name: 'Redes TCP/IP, VLANs, SDN', en: 'TCP/IP Networking, VLANs, SDN', layer: 'redes', areas: ['infraestructura'] },
+  { name: 'Administración de Sistemas Linux y Windows Server', en: 'Linux & Windows Server Administration', layer: 'redes', areas: ['infraestructura'] },
   { name: 'Nginx, systemd, Tailscale, SSH/TLS', en: 'Nginx, systemd, Tailscale, SSH/TLS', layer: 'redes', areas: ['infraestructura'] },
   { name: 'Cisco Packet Tracer', en: 'Cisco Packet Tracer', layer: 'redes', areas: ['infraestructura'] },
 
@@ -40,22 +41,27 @@ export const stack = [
   { name: 'RAG, LLMs', en: 'RAG, LLMs', layer: 'ia', areas: ['desarrollo', 'ia'] },
   { name: 'Spec-Driven Development (SDD)', en: 'Spec-Driven Development (SDD)', layer: 'ia', areas: ['desarrollo', 'ia'] },
   { name: 'n8n, BullMQ', en: 'n8n, BullMQ', layer: 'ia', areas: ['desarrollo', 'ia'] },
+  { name: 'TensorFlow / Keras, Deep Learning (CNN)', en: 'TensorFlow / Keras, Deep Learning (CNN)', layer: 'ia', areas: ['ia', 'desarrollo'] },
 
-  // Gestión & Calidad (QA) — Gestión de proyectos, agilidad y testing
+  // QA y Testing de Software — orientado a calidad de software
+  { name: 'Pruebas Unitarias y E2E Automatizadas, Cypress, Postman', en: 'Automated Unit & E2E Testing, Cypress, Postman', layer: 'qa', areas: ['desarrollo'] },
+  { name: 'Cucumber (BDD), JUnit 5, Testcontainers', en: 'Cucumber (BDD), JUnit 5, Testcontainers', layer: 'qa', areas: ['desarrollo'] },
+
+  // Gestión de Proyectos y Procesos — orientado a negocio y procesos
   { name: 'Gestión de Proyectos (PMBOK)', en: 'Project Management (PMBOK)', layer: 'metodo', areas: ['desarrollo'] },
+  { name: 'Gestión y Mejora de Procesos (Fichas de Procesos, KPIs/OKRs)', en: 'Process Management & Improvement (Process Sheets, KPIs/OKRs)', layer: 'metodo', areas: ['desarrollo'] },
   { name: 'Scrum, Jira', en: 'Scrum, Jira', layer: 'metodo', areas: ['desarrollo'] },
-  { name: 'Pruebas Automatizadas, Cypress, Postman', en: 'Automated Testing, Cypress, Postman', layer: 'metodo', areas: ['desarrollo'] },
-  { name: 'Cucumber (BDD), JUnit 5, Testcontainers', en: 'Cucumber (BDD), JUnit 5, Testcontainers', layer: 'metodo', areas: ['desarrollo'] },
 ];
 
 export const STACK_LAYERS = [
-  { key: 'backend', es: 'Backend', en: 'Backend' },
-  { key: 'frontend', es: 'Frontend', en: 'Frontend' },
+  { key: 'backend', es: 'Desarrollo de Software Backend', en: 'Backend Software Development' },
+  { key: 'frontend', es: 'Desarrollo de Software Frontend', en: 'Frontend Software Development' },
   { key: 'datos', es: 'Datos y Bases de Datos', en: 'Data & Databases' },
   { key: 'cloud', es: 'Cloud & DevOps', en: 'Cloud & DevOps' },
   { key: 'redes', es: 'Redes & Sistemas', en: 'Networking & Systems' },
   { key: 'ia', es: 'IA y Automatización', en: 'AI & Automation' },
-  { key: 'metodo', es: 'Gestión & Calidad (QA)', en: 'Management & QA' },
+  { key: 'qa', es: 'QA y Testing de Software', en: 'QA & Software Testing' },
+  { key: 'metodo', es: 'Gestión de Proyectos y Procesos', en: 'Project & Process Management' },
 ];
 
 // Chips del Hero (RF-003): selección curada, no un slice del array.

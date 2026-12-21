@@ -1,0 +1,226 @@
+// Perfil CV: Desarrollador Full-Stack (Enfoque Backend + IA y Automatizaciones)
+// Unifica vacantes de desarrollo Backend y Full-Stack (Node.js/NestJS, Python/FastAPI, Java/Spring Boot, React/Next.js) con automatizaciones e IA aplicada.
+
+export const perfilCv = {
+  id: 'desarrollo',
+  order: 1,
+  fileSlug: 'desarrollo',
+  label: {
+    es: 'Desarrollador Full-Stack (Enfoque Backend)',
+    en: 'Full-Stack Developer (Backend Focus)',
+  },
+  description: {
+    es: 'Enfocado en desarrollo Backend y Full-Stack con NestJS/TypeScript, Python/FastAPI, Java 21/Spring Boot 3 y React/Next.js, SQL/Redis/BullMQ, Testing (JUnit 5, Testcontainers, BDD, Cypress), Docker e IA/Automatizaciones.',
+    en: 'Focused on Backend and Full-Stack development with NestJS/TypeScript, Python/FastAPI, Java 21/Spring Boot 3, and React/Next.js, SQL/Redis/BullMQ, Testing (JUnit 5, Testcontainers, BDD, Cypress), Docker, and AI/Automations.',
+  },
+  projects: ['trimia', 'nube-privada', 'gestion-multi-gimnasio', 'guardia-medica'],
+  appliedSlugs: ['trimia', 'nube-privada'],
+  i18n: {
+    es: {
+      role: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Desarrollador Full-Stack (Enfoque Backend) | Node.js (NestJS), Python (FastAPI), Java (Spring Boot), React y SQL',
+      lead: 'Diseño de APIs REST, sistemas transaccionales multi-tenant, workers asíncronos, interfaces web claras y automatizaciones con IA.',
+      about:
+        'Estudiante de 5.º año de Ingeniería en Sistemas de Información con perfil integral en desarrollo full-stack con foco principal en backend, arquitectura de software y sistemas distribuidos, complementado con infraestructura y automatizaciones con IA generativa. Experiencia práctica construyendo productos digitales de punta a punta: APIs, plataformas transaccionales multi-tenant, flujos asíncronos con colas de mensajería e idempotencia e interfaces web claras, reactivas y accesibles bajo arquitecturas limpias, Spec-Driven Development (SDD) y pruebas unitarias, de integración, BDD, E2E y de carga automatizadas.\n\nComplemento mi perfil técnico con formación en gestión de proyectos (PMBOK, Scrum) y conocimientos en modelado y mejora continua de procesos, gestión de calidad y seguimiento de indicadores (KPIs y OKRs), traduciendo reglas operativas complejas en soluciones confiables, trazables y alineadas con el negocio.',
+      harvard: {
+        headline: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Desarrollador Full-Stack (Enfoque Backend) | NestJS · Python · FastAPI · Java 21 · Spring Boot 3 · React · PostgreSQL',
+        summary:
+          'Estudiante de 5.º año de Ingeniería en Sistemas de Información con perfil integral en desarrollo full-stack con foco principal en backend, arquitectura de software y sistemas distribuidos, complementado con infraestructura y automatizaciones con IA generativa. Experiencia práctica construyendo productos digitales de punta a punta: APIs, plataformas transaccionales multi-tenant, flujos asíncronos con colas de mensajería e idempotencia e interfaces web claras, reactivas y accesibles bajo arquitecturas limpias, Spec-Driven Development (SDD) y pruebas unitarias, de integración, BDD, E2E y de carga automatizadas.\n\nComplemento mi perfil técnico con formación en gestión de proyectos (PMBOK, Scrum) y conocimientos en modelado y mejora continua de procesos, gestión de calidad y seguimiento de indicadores (KPIs y OKRs), traduciendo reglas operativas complejas en soluciones confiables, trazables y alineadas con el negocio.',
+        interests: [
+          { title: 'Arquitectura Limpia y dominio', text: 'Modelo reglas de negocio complejas con separación estricta de capas, puertos e interfaces, aislamiento multi-tenant, transacciones ACID y control de concurrencia.' },
+          { title: 'Producto punta a punta y asíncrono', text: 'Conecto interfaces claras con APIs, colas de trabajo tolerantes a reintentos (BullMQ, Redis, workers) e integraciones automatizadas con IA bajo control humano.' },
+          { title: 'Calidad verificable y rendimiento', text: 'Valido servicios y flujos con pruebas unitarias, BDD, E2E e integración sobre contenedores reales (JUnit 5, Testcontainers, Cypress) en CI/CD y ensayos p95.' },
+        ],
+      },
+      skills: [
+        {
+          key: 'backend',
+          label: 'Backend y Arquitectura',
+          harvardLabel: 'Backend y Arquitectura',
+          items: [
+            'Node.js, NestJS, Express, TypeScript',
+            'Java 21, Spring Boot 3, Spring Security, Spring Data JPA / Hibernate',
+            'Python, FastAPI, Workers y Cola de Mensajería (BullMQ)',
+            'Arquitectura Limpia, SOLID, APIs RESTful, Webhooks, JWT, Argon2, RBAC',
+          ],
+        },
+        {
+          key: 'frontend',
+          label: 'Frontend e Interfaces Web',
+          harvardLabel: 'Frontend',
+          items: [
+            'React, Next.js, JavaScript (ES6+), Vite, HTML5, CSS3, Tailwind CSS',
+            'Diseño Responsive, Paneles en tiempo real, Thymeleaf, HTMX',
+          ],
+        },
+        {
+          key: 'datos',
+          label: 'Bases de Datos y Caché',
+          harvardLabel: 'Datos y Mensajería',
+          items: [
+            'PostgreSQL, MySQL 8, Transacciones ACID y Control de Concurrencia',
+            'Flyway, Prisma, JPA/Hibernate, Redis, MongoDB, ChromaDB',
+          ],
+        },
+        {
+          key: 'qa',
+          label: 'Testing, DevOps e Infraestructura',
+          harvardLabel: 'Testing y DevOps',
+          items: [
+            'JUnit 5, Testcontainers, Cucumber (BDD), Cypress, Carga (p95), Postman',
+            'Docker, Docker Compose, OCI, GitHub Actions (CI/CD), Linux, Nginx, AWS',
+          ],
+        },
+        {
+          key: 'ia',
+          label: 'IA Aplicada, Automatizaciones y Prácticas',
+          harvardLabel: 'IA, Automatizaciones y Prácticas',
+          items: [
+            'LangGraph, RAG con permisos, LLMs, n8n, Spec-Driven Development (SDD), Scrum',
+          ],
+        },
+      ],
+    },
+    en: {
+      role: 'Advanced Information Systems Engineering Student & Full-Stack Developer (Backend Focus) | Node.js (NestJS), Python (FastAPI), Java (Spring Boot), React & SQL',
+      lead: 'Designing REST APIs, multi-tenant transactional systems, async workers, responsive web interfaces, and AI automations.',
+      about:
+        'Fifth-year Information Systems Engineering student with a well-rounded profile in full-stack development focused primarily on backend, software architecture, and distributed systems, complemented by infrastructure and generative AI automations. Hands-on experience building end-to-end digital products: APIs, multi-tenant transactional platforms, idempotent asynchronous message-queue workflows, and clear, responsive, accessible web interfaces under Clean Architecture, Spec-Driven Development (SDD), and automated unit, integration, BDD, E2E, and load testing.\n\nComplements this technical background with training in project management (PMBOK, Scrum) and knowledge of process modeling and continuous improvement, quality management, and KPI/OKR tracking to translate complex operational rules into reliable, auditable, business-aligned solutions.',
+      harvard: {
+        headline: 'Advanced Information Systems Engineering Student & Full-Stack Developer (Backend Focus) | NestJS · Python · FastAPI · Java 21 · Spring Boot 3 · React · PostgreSQL',
+        summary:
+          'Fifth-year Information Systems Engineering student with a well-rounded profile in full-stack development focused primarily on backend, software architecture, and distributed systems, complemented by infrastructure and generative AI automations. Hands-on experience building end-to-end digital products: APIs, multi-tenant transactional platforms, idempotent asynchronous message-queue workflows, and clear, responsive, accessible web interfaces under Clean Architecture, Spec-Driven Development (SDD), and automated unit, integration, BDD, E2E, and load testing.\n\nComplements this technical background with training in project management (PMBOK, Scrum) and knowledge of process modeling and continuous improvement, quality management, and KPI/OKR tracking to translate complex operational rules into reliable, auditable, business-aligned solutions.',
+        interests: [
+          { title: 'Clean Architecture & domain', text: 'I model complex business rules with strict layer boundaries, explicit ports/interfaces, multi-tenant isolation, ACID transactions, and concurrency safety.' },
+          { title: 'End-to-end & async products', text: 'I pair clear web interfaces with retry-safe queues (BullMQ, Redis, workers), transactional APIs, and human-supervised AI workflow automations.' },
+          { title: 'Verifiable quality & performance', text: 'I validate services and UI flows through unit, BDD, E2E, and real-container integration suites (JUnit 5, Testcontainers, Cypress) in CI/CD plus p95 load tests.' },
+        ],
+      },
+      skills: [
+        {
+          key: 'backend',
+          label: 'Backend & Architecture',
+          harvardLabel: 'Backend & Architecture',
+          items: [
+            'Node.js, NestJS, Express, TypeScript',
+            'Java 21, Spring Boot 3, Spring Security, Spring Data JPA / Hibernate',
+            'Python, FastAPI, Workers & Message Queues (BullMQ)',
+            'Clean Architecture, SOLID, RESTful APIs, Webhooks, JWT, Argon2, RBAC',
+          ],
+        },
+        {
+          key: 'frontend',
+          label: 'Frontend & Web Interfaces',
+          harvardLabel: 'Frontend',
+          items: [
+            'React, Next.js, JavaScript (ES6+), Vite, HTML5, CSS3, Tailwind CSS',
+            'Responsive Design, Real-time Dashboards, Thymeleaf, HTMX',
+          ],
+        },
+        {
+          key: 'datos',
+          label: 'Databases & Caching',
+          harvardLabel: 'Data & Messaging',
+          items: [
+            'PostgreSQL, MySQL 8, ACID Transactions & Concurrency Control',
+            'Flyway, Prisma, JPA/Hibernate, Redis, MongoDB, ChromaDB',
+          ],
+        },
+        {
+          key: 'qa',
+          label: 'Testing, DevOps & Infrastructure',
+          harvardLabel: 'Testing & DevOps',
+          items: [
+            'JUnit 5, Testcontainers, Cucumber (BDD), Cypress, Load Tests (p95), Postman',
+            'Docker, Docker Compose, OCI, GitHub Actions (CI/CD), Linux, Nginx, AWS',
+          ],
+        },
+        {
+          key: 'ia',
+          label: 'Applied AI, Automations & Practices',
+          harvardLabel: 'AI, Automations & Practices',
+          items: [
+            'LangGraph, Permission-Filtered RAG, LLMs, n8n, Spec-Driven Development (SDD), Scrum',
+          ],
+        },
+      ],
+    },
+  },
+  projectOverrides: {
+    trimia: {
+      i18n: {
+        es: {
+          harvard: {
+            role: 'Desarrollador Full-Stack, Backend e IA (NestJS / React) · Tesis de grado (UTN-FRT)',
+          },
+          bullets: [
+            'Construí el backend en NestJS y TypeScript con PostgreSQL (Prisma), desacoplando webhooks autenticados de WhatsApp/n8n mediante colas asíncronas en BullMQ y Redis con idempotencia, reintentos acotados y control de versión ante operaciones concurrentes.',
+            'Implementé cierre transaccional de ventas financiadas, recuperación de conocimiento (RAG en ChromaDB) filtrada por permisos y un panel operativo en React en tiempo real para supervisión humana y auditoría completa de conversaciones.',
+          ],
+        },
+        en: {
+          harvard: {
+            role: 'Full-Stack, Backend & AI Developer (NestJS / React) · Degree Thesis (UTN-FRT)',
+          },
+          bullets: [
+            'Engineered the NestJS and TypeScript backend with PostgreSQL (Prisma), decoupling authenticated WhatsApp/n8n webhooks via BullMQ and Redis async queues with idempotency, bounded retries, and versioned concurrency control.',
+            'Implemented transactional financed-sale closings, permission-filtered ChromaDB RAG retrieval, and a real-time React operational dashboard for human-in-the-loop supervision and full conversation audit trails.',
+          ],
+        },
+      },
+    },
+    'nube-privada': {
+      i18n: {
+        es: {
+          harvard: {
+            role: 'Desarrollador Backend y Full-Stack (Python / FastAPI / React) · Práctica Supervisada',
+          },
+          bullets: [
+            'Desarrollé la API REST en Python/FastAPI, un worker asíncrono respaldado por PostgreSQL y el portal web en React para orquestar despliegues LXC/Docker sobre Proxmox VE sin exponer credenciales del hipervisor, con reserva transaccional de CPU, RAM y disco.',
+            'Validé concurrencia sobre PostgreSQL real, reconciliación de estados ante fallos asíncronos, más de 900 pruebas automatizadas y un ensayo de carga con 100 servicios y 12,96 M de observaciones manteniendo latencia p95 ≤ 3 s.',
+          ],
+        },
+        en: {
+          harvard: {
+            role: 'Backend & Full-Stack Developer (Python / FastAPI / React) · Supervised Practicum',
+          },
+          bullets: [
+            'Developed the Python/FastAPI REST API, a PostgreSQL-backed async worker, and the React self-service portal to orchestrate LXC/Docker deployments on Proxmox VE without exposing hypervisor credentials, enforcing transactional CPU, RAM, and storage reservations.',
+            'Validated concurrency against real PostgreSQL, state reconciliation on async failures, 900+ automated tests, and a load benchmark across 100 services and 12.96M observations sustaining p95 latency ≤ 3 s.',
+          ],
+        },
+      },
+    },
+    'gestion-multi-gimnasio': {
+      i18n: {
+        es: {
+          bullets: [
+            'Diseñé y migré un sistema de escritorio heredado hacia una arquitectura SaaS web multi-tenant con Java 21, Spring Boot 3, Thymeleaf y HTMX, implementando aislamiento lógico de datos por gimnasio, autenticación y RBAC con Spring Security y reglas comerciales configurables por tenant.',
+            'Modelé la persistencia transaccional en PostgreSQL con JPA/Hibernate y migraciones versionadas en Flyway (membresías, pagos parciales, estados de cuenta y reservas con control de cupo), validada mediante pruebas de integración reales con JUnit 5 y Testcontainers en GitHub Actions CI.',
+          ],
+        },
+        en: {
+          bullets: [
+            'Architected and migrated a legacy desktop system into a multi-tenant web SaaS using Java 21, Spring Boot 3, Thymeleaf, and HTMX, implementing per-gym tenant data isolation, Spring Security authentication/RBAC, and tenant-configurable business rules.',
+            'Modeled transactional persistence in PostgreSQL with JPA/Hibernate and versioned Flyway migrations (memberships, partial payments, balances, and capacity-checked class bookings), verified by JUnit 5 and Testcontainers integration tests in GitHub Actions CI.',
+          ],
+        },
+      },
+    },
+    'guardia-medica': {
+      i18n: {
+        es: {
+          bullets: [
+            'Implementé un backend modular en Arquitectura Limpia de 4 capas desacopladas mediante 17 puertos/interfaces de dominio, value objects con invariantes clínicos estrictos, persistencia SQL sobre MySQL 8, interfaz React/Vite y autenticación segura JWT/Argon2.',
+            'Desarrollé la lógica determinista de priorización clínica (5 niveles de urgencia con desempate FIFO) respaldada por 31 pruebas unitarias y 5 escenarios BDD en Cucumber ejecutados automáticamente en cada Pull Request mediante GitHub Actions.',
+          ],
+        },
+        en: {
+          bullets: [
+            'Implemented a modular 4-layer Clean Architecture backend decoupled via 17 domain ports/interfaces, clinical value objects enforcing strict invariants, SQL persistence on MySQL 8, a React/Vite frontend, and JWT/Argon2 authentication.',
+            'Engineered deterministic clinical triage prioritization (5 severity tiers with FIFO tie-breaking) backed by 31 unit tests and 5 Cucumber BDD scenarios running automatically on every Pull Request via GitHub Actions.',
+          ],
+        },
+      },
+    },
+  },
+};

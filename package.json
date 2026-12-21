@@ -11,7 +11,6 @@
     "cv:pdf": "node generador/cli.mjs",
     "cv:install": "playwright install chromium",
     "cv:test": "node --test generador/test/*.test.mjs",
-    "cv:studio": "node generador/studio-cli.mjs",
     "docker:up": "docker compose up -d",
     "docker:down": "docker compose down",
     "docker:logs": "docker compose logs -f",
