@@ -38,13 +38,8 @@ services:
       - .:/app
       - /app/node_modules
       - ./output:/app/output
-      - cv-studio-data:/root/.cv-studio
     networks:
       - portafolio-net
-
-volumes:
-  cv-studio-data:
-    driver: local
 
 networks:
   portafolio-net:

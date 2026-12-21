@@ -10,6 +10,7 @@ export const formacion = [
     type: 'carrera',
     period: { start: '2021-04', end: null },
     status: 'en_curso',
+    location: 'San Miguel de Tucumán, AR',
     verification: null,
     certificate: null,
     i18n: {
@@ -21,6 +22,7 @@ export const formacion = [
     type: 'bootcamp',
     period: { start: '2023-08', end: '2024-05' },
     status: 'finalizado',
+    location: 'San Miguel de Tucumán, AR',
     verification: null,
     certificate: '/certificados/RC.jpeg',
     i18n: {
@@ -48,6 +50,17 @@ export const formacion = [
     i18n: {
       es: { title: 'Spec Driven Development (SDD) y agentes de IA', institution: 'Udemy', statusLabel: null },
       en: { title: 'Spec Driven Development (SDD) and AI agents', institution: 'Udemy', statusLabel: null },
+    },
+  },
+  {
+    type: 'curso',
+    period: { start: null, end: '2026-12' },
+    status: 'finalizado',
+    verification: null,
+    certificate: null,
+    i18n: {
+      es: { title: 'Liderazgo empresarial', institution: 'Santander X · ISDI', statusLabel: null },
+      en: { title: 'Business Leadership', institution: 'Santander X · ISDI', statusLabel: null },
     },
   },
 ];

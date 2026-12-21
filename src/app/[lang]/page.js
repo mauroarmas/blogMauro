@@ -250,11 +250,14 @@ const TECH_ICON = {
   'ChromaDB (vectorial)': IconBraces,
   'ChromaDB (Vector DB)': IconBraces,
   'Prisma, Hibernate/JPA, Flyway': IconLayers,
+  'Power BI': IconDb,
   'Redes TCP/IP': IconNetwork,
   'Redes TCP/IP, SDN': IconNetwork,
+  'Redes TCP/IP, VLANs, SDN': IconNetwork,
   'Cisco Packet Tracer': IconNodes,
   'Linux (admin)': IconTerminal,
   'Administración de Sistemas Linux': IconTerminal,
+  'Administración de Sistemas Linux y Windows Server': IconTerminal,
   'nginx · systemd': IconServer,
   'Nginx, systemd, Tailscale, SSH/TLS': IconServer,
   'Proxmox VE · LXC': IconLayers,
@@ -262,10 +265,12 @@ const TECH_ICON = {
   'Docker': IconCube,
   'Docker, OCI': IconCube,
   'AWS': IconCloud,
+  'AWS, GCP': IconCloud,
   'CI/CD · GitHub Actions': IconLoop,
   'CI/CD, GitHub Actions, TrueNAS': IconLoop,
   'n8n': IconNodes,
   'n8n, BullMQ': IconNodes,
+  'TensorFlow / Keras, Deep Learning (CNN)': IconBolt,
   'LangGraph · LangChain': IconLink,
   'LangGraph, LangChain, Sistemas Multiagente': IconLink,
   'RAG · LLM': IconBook,
@@ -273,6 +278,7 @@ const TECH_ICON = {
   'Spec-Driven Development (SDD)': IconCode,
   'Gestión de proyectos (PMBok)': IconCheckSquare,
   'Gestión de Proyectos (PMBOK)': IconCheckSquare,
+  'Gestión y Mejora de Procesos (Fichas de Procesos, KPIs/OKRs)': IconLoop,
   'Scrum': IconLoop,
   'Scrum, Jira': IconLoop,
   'Jira': IconLayers,
@@ -280,6 +286,8 @@ const TECH_ICON = {
   'Cypress': IconTerminal,
   'Cypress y Postman': IconTerminal,
   'Pruebas Automatizadas, Cypress, Postman': IconTerminal,
+  'Pruebas Unitarias y E2E Automatizadas, Cypress, Postman': IconTerminal,
+  'Cucumber (BDD), JUnit 5': IconCheckSquare,
   'Cucumber (BDD), JUnit 5, Testcontainers': IconCheckSquare,
 };
 
@@ -387,7 +395,11 @@ export default async function Home({ params }) {
         </div>
         <div className="about">
           <span className="aside-note" aria-hidden="true"></span>
-          <p>{perfil.about}</p>
+          <div>
+            {perfil.about.split(/\n+/).map((paragraph, index) => (
+              <p key={index} style={index > 0 ? { marginTop: '1rem' } : undefined}>{paragraph}</p>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -425,7 +437,7 @@ export default async function Home({ params }) {
             const items = stack.filter((s) => s.layer === layer.key);
             if (items.length === 0) return null;
             return (
-              <div className={`layer ${layer.key === 'metodo' ? 'layer-wide' : ''}`} key={layer.key}>
+              <div className="layer" key={layer.key}>
                 <h3>{layer[lang] || layer.es}</h3>
                 <ul>
                   {items.map((s) => {

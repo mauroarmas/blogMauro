@@ -31,9 +31,9 @@ export function generateStaticParams() {
 }
 
 export const metadata = {
-  title: 'Mauro Armas — Desarrollo Full-Stack · Infraestructura · Automatizaciones e IA',
+  title: 'Mauro Armas — Estudiante avanzado de Ing. en Sistemas · Desarrollo · IA · Cloud',
   description:
-    'Mauro Armas. Desarrollo full-stack (NestJS, FastAPI, React/Next.js, PostgreSQL), IA generativa (LangGraph, RAG, LLMs), redes TCP/IP e infraestructura cloud (Proxmox VE, Linux, Docker, AWS). Tucumán, Argentina.',
+    'Mauro Armas. Estudiante avanzado de Ingeniería en Sistemas de Información (UTN-FRT). Desarrollo full-stack enfoque backend (NestJS, FastAPI, Java/Spring Boot, React/Next.js, PostgreSQL), IA y automatizaciones (LangGraph, RAG, LLMs, n8n, CNN), redes TCP/IP, cloud/DevOps (Proxmox VE, Linux, Docker, AWS/GCP) y análisis funcional/BI. Tucumán, Argentina.',
   icons: {
     icon: '/icon.png',
     apple: '/icon.png',

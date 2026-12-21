@@ -20,26 +20,35 @@ a { color: inherit; text-decoration-thickness: .6px; text-underline-offset: 2px;
 .cv-side-content { flex: 1; min-height: 0; }
 .cv-main { min-width: 0; min-height: 0; padding: 11mm 11mm 9mm; display: flex; flex-direction: column; }
 .cv-main-content { flex: 1; min-height: 0; }
-.cv-header { margin-bottom: 5.5mm; padding-bottom: 4.5mm; border-bottom: .6mm solid var(--ink); flex-shrink: 0; }
+.cv-header { margin-bottom: 4.5mm; padding-bottom: 4mm; border-bottom: .6mm solid var(--ink); flex-shrink: 0; }
 .eyebrow { font-family: var(--mono); font-size: 6.8pt; line-height: 1.5; text-transform: uppercase; letter-spacing: .03em; color: var(--ink-muted); margin: 0 0 3mm; }
-.cv-header h1 { font-family: var(--serif); font-size: 34pt; font-weight: 500; letter-spacing: -.01em; word-spacing: .04em; line-height: 1; margin: 0 0 2.5mm; }
-.cv-role { font-size: 10.8pt; line-height: 1.38; margin: 0; font-weight: 600; }
-.cv-lead { font-size: 8.8pt; line-height: 1.42; margin: 2.2mm 0 0; color: var(--ink-muted); }
-.cv-block { display: flow-root; margin: 0 0 4.5mm; }
-.section-label { font-size: 8pt; text-transform: uppercase; letter-spacing: .03em; margin: 0 0 2.8mm; font-weight: 700; color: var(--gold-dark); }
-.biography p { font-size: 9.2pt; line-height: 1.46; margin: 0; }
-.project { padding-bottom: 3.8mm; border-bottom: .2mm solid var(--paper-rule); margin-bottom: 3.8mm; }
+.cv-header h1 { font-family: var(--serif); font-size: 34pt; font-weight: 500; letter-spacing: -.01em; word-spacing: .04em; line-height: 1; margin: 0 0 2.4mm; }
+.header-about { margin: 0 0 1.4mm; }
+.cv-role { font-size: 9.8pt; line-height: 1.36; margin: 0; font-weight: 600; }
+.cv-lead { font-size: 8.8pt; line-height: 1.42; margin: 2mm 0 0; color: var(--ink-muted); }
+.cv-block { display: flow-root; margin: 0 0 4mm; }
+.section-start { padding-top: 3.5mm; border-top: .6mm solid var(--ink); }
+.cv-main-content > .section-start:first-child { padding-top: 0; border-top: none; }
+.section-label { font-size: 8pt; text-transform: uppercase; letter-spacing: .03em; margin: 0 0 2.5mm; font-weight: 700; color: var(--gold-dark); }
+.biography p { font-size: 8.9pt; line-height: 1.44; margin: 0; }
+.biography p + p { margin-top: 1.6mm; }
+.project { padding-bottom: 3.2mm; border-bottom: .2mm solid var(--paper-rule); margin-bottom: 3.2mm; }
+.project:has(+ .section-start) { border-bottom: none; padding-bottom: 0; margin-bottom: 4mm; }
 .project-heading { display: flex; align-items: baseline; gap: 2.2mm; margin-bottom: 1.5mm; }
 .project-number { color: var(--ink-muted); flex-shrink: 0; transform: translateY(.2mm); }
 .project h3 { font-family: var(--serif); font-size: 12pt; font-weight: 500; letter-spacing: 0; word-spacing: .04em; line-height: 1.2; margin: 0; }
-.recognition { float: right; color: var(--ink); background: var(--accent); padding: 1mm 2mm; font-size: 7pt; font-weight: 700; margin: 0 0 1.2mm 2.5mm; border-radius: 1mm; white-space: nowrap; }
-.project-meta { margin: 0 0 1.8mm; font-size: 7.4pt; line-height: 1.4; color: var(--ink-muted); font-kerning: none; letter-spacing: .01em; }
+.recognition { display: inline; color: var(--ink); background: var(--accent); padding: .25mm 1.2mm; font-weight: 700; border-radius: 1mm; white-space: nowrap; }
+.project-meta { margin: 0 0 1.8mm; font-size: 7.2pt; line-height: 1.4; color: var(--ink-muted); font-kerning: none; letter-spacing: .01em; }
 .meta-item { white-space: nowrap; word-break: keep-all; hyphens: none; }
 .project-description { clear: both; font-size: 9pt; line-height: 1.42; margin: 0 0 1.8mm; padding-left: 4.2mm; }
 .project-description li { margin-bottom: .8mm; }
 .project-description li:last-child { margin-bottom: 0; }
 .project-stack { font-size: 7.2pt; line-height: 1.45; color: var(--ink-muted); margin: 0; font-kerning: none; letter-spacing: .01em; }
 .project-stack strong { font-weight: 600; color: var(--ink); margin-right: .8mm; }
+.main-edu-section { margin: 1mm 0 3.8mm; }
+.main-edu-grid { display: grid; grid-template-columns: 1fr; gap: 2.2mm; }
+.main-edu-item h3 { font-family: var(--serif); font-size: 10.6pt; font-weight: 500; line-height: 1.25; margin: 0 0 .5mm; }
+.main-edu-item .edu-meta { font-size: 7.3pt; line-height: 1.38; color: var(--ink-muted); margin: 0; font-kerning: none; letter-spacing: .01em; }
 .portrait-block { margin-bottom: 5mm; }
 .portrait { display: block; width: 32mm; height: 32mm; margin: 0 auto; border-radius: 50%; object-fit: cover; object-position: center 35%; border: .5mm solid var(--accent); }
 .side-label { font-family: var(--mono); font-weight: 500; color: var(--accent); font-size: 7.5pt; line-height: 1.4; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 2.2mm; padding-bottom: 1.2mm; border-bottom: .2mm solid var(--line); }

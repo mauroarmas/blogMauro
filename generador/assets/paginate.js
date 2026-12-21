@@ -3,11 +3,13 @@
   const metadata = JSON.parse(document.getElementById('cv-metadata').textContent);
   const pages = document.getElementById('pages');
   const sheets = [];
+  // `single`: una sola columna (formato Harvard). Sin valor: barra lateral y columna principal.
+  const single = metadata.layout === 'single';
   function newPage() {
     const sheet = document.createElement('article');
-    sheet.className = 'sheet';
+    sheet.className = single ? 'sheet sheet-single' : 'sheet';
     sheet.setAttribute('aria-label', `${metadata.page} ${sheets.length + 1}`);
-    sheet.innerHTML = '<aside class="cv-side"><div class="cv-side-content"></div></aside><main class="cv-main"><div class="cv-main-content"></div></main>';
+    sheet.innerHTML = single ? '<main class="cv-main"><div class="cv-main-content"></div></main>' : '<aside class="cv-side"><div class="cv-side-content"></div></aside><main class="cv-main"><div class="cv-main-content"></div></main>';
     const main = sheet.querySelector('.cv-main');
     if (!sheets.length) main.prepend(document.getElementById('first-header').content.cloneNode(true));
     pages.append(sheet);
@@ -79,15 +81,15 @@
     await document.fonts.ready;
     newPage();
     placeBlocks('main-source', '.cv-main-content');
-    placeBlocks('side-source', '.cv-side-content');
+    if (!single) placeBlocks('side-source', '.cv-side-content');
     await Promise.all([...document.images].map(img => img.decode()));
     const overflow = [];
     for (const [index, sheet] of sheets.entries()) {
-      for (const selector of ['.cv-main-content', '.cv-side-content']) {
+      for (const selector of single ? ['.cv-main-content'] : ['.cv-main-content', '.cv-side-content']) {
         const container = sheet.querySelector(selector);
         if (!fits(container) || container.scrollWidth > container.clientWidth + 2 || container.getBoundingClientRect().bottom > sheet.getBoundingClientRect().bottom + 1) overflow.push(index + 1);
       }
-      if (sheet.querySelector('.cv-side-content').children.length) {
+      if (!single && sheet.querySelector('.cv-side-content').children.length) {
         const sep = document.createElement('span');
         sep.className = 'ats-col-sep';
         sep.setAttribute('aria-hidden', 'true');
