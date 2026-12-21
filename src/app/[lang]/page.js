@@ -4,6 +4,7 @@ import Nav from '@/components/Nav';
 import ProjectCard from '@/components/ProjectCard';
 import ProjectFilter from '@/components/ProjectFilter';
 import CopyButton from '@/components/CopyButton';
+import CertificatePreview from '@/components/CertificatePreview';
 import { getPerfil, getCvPath, getCvFileName } from '@/content/perfil';
 import { stack, STACK_LAYERS, featuredStack } from '@/content/stack';
 import { formacion } from '@/content/formacion';
@@ -413,13 +414,24 @@ export default async function Home({ params }) {
             const t = f.i18n[lang] || f.i18n.es;
             const TypeIcon = FORMACION_ICON[f.type];
             return (
-              <div className="edu-row" key={t.title}>
+              <div className={`edu-row${f.certificate ? ' has-cert' : ''}`} key={t.title}>
                 <div className="edu-main">
                   {TypeIcon && <TypeIcon />}
                   <h3 className="et">{t.title}</h3>
                   {t.statusLabel && <span className="edu-badge">{t.statusLabel}</span>}
                 </div>
-                <span className="ei">{t.institution}</span>
+                <div className="edu-aside">
+                  <span className="ei">{t.institution}</span>
+                  {f.certificate && (
+                    <CertificatePreview
+                      src={f.certificate}
+                      title={t.title}
+                      institution={t.institution}
+                      openLabel={dict.education?.verCertificado || 'Ver certificado'}
+                      closeLabel={dict.education?.cerrar || 'Cerrar'}
+                    />
+                  )}
+                </div>
               </div>
             );
           })}

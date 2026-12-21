@@ -1,12 +1,25 @@
 'use client';
 
+import { useEffect } from 'react';
 import Link from 'next/link';
 import { getCvPath, getCvFileName } from '@/content/perfil';
+
+function applySavedTheme() {
+  try {
+    document.documentElement.dataset.theme = localStorage.getItem('ma-theme') || 'dark';
+  } catch {
+    document.documentElement.dataset.theme = 'dark';
+  }
+}
 
 // El ícono visible (sol/luna) lo decide el CSS a partir de html[data-theme], no de
 // estado de React — así no hay mismatch de hidratación entre server y el tema ya
 // aplicado por el script inline de layout.js antes del primer paint.
-function ThemeSwitch({ label }) {
+function ThemeSwitch({ label, lang }) {
+  useEffect(() => {
+    applySavedTheme();
+  }, [lang]);
+
   function toggle() {
     const root = document.documentElement;
     const next = root.dataset.theme === 'light' ? 'dark' : 'light';
@@ -54,7 +67,7 @@ export default function Nav({ lang, dict, basePath = '', search = '' }) {
         <span className="sep">/</span>
         <Link href={`/en${basePath}${search}`} aria-current={lang === 'en' ? 'page' : undefined}>EN</Link>
       </div>
-      <ThemeSwitch label={dict.nav.cambiarTema} />
+      <ThemeSwitch label={dict.nav.cambiarTema} lang={lang} />
       <a className="btn-cv" href={getCvPath(lang)} download={getCvFileName(lang)}>
         <svg className="ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16" />

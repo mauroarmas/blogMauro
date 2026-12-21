@@ -57,7 +57,7 @@ export const formacion = [
     period: { start: null, end: '2026-12' },
     status: 'finalizado',
     verification: null,
-    certificate: null,
+    certificate: '/certificados/liderazgo-empresarial.jpg',
     i18n: {
       es: { title: 'Liderazgo empresarial', institution: 'Santander X · ISDI', statusLabel: null },
       en: { title: 'Business Leadership', institution: 'Santander X · ISDI', statusLabel: null },

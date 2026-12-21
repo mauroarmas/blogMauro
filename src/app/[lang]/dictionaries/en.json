@@ -66,6 +66,10 @@
     "copiar": "copy",
     "copiado": "copied"
   },
+  "education": {
+    "verCertificado": "View certificate",
+    "cerrar": "Close"
+  },
   "admin": {
     "loginTitle": "Sign in",
     "passwordLabel": "Password",

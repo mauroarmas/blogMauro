@@ -464,12 +464,27 @@ a:hover { color: var(--accent); }
 
 /* ---------------- formación ---------------- */
 .edu { margin-top: 22px; border-top: 1px solid var(--line); }
-.edu-row { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.edu-row { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
 .edu-main { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
 .edu-main .ti { flex: 0 0 auto; color: var(--accent); opacity: .8; position: relative; top: 1px; }
 .edu-row .et { font-family: var(--serif); font-size: 20px; line-height: 1.25; margin: 0; }
 .edu-badge { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); border: 1px solid oklch(0.82 0.075 80 / 0.28); border-radius: 4px; padding: 3px 8px; white-space: nowrap; }
+.edu-aside { display: flex; align-items: center; justify-content: flex-end; gap: 14px; }
 .edu-row .ei { font-family: var(--sans); font-size: 13px; color: var(--mut); text-align: right; }
+.edu-cert-btn { position: relative; display: inline-flex; padding: 0; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--bg-2, transparent); cursor: pointer; flex-shrink: 0; transition: border-color .18s ease, transform .18s ease; }
+.edu-cert-btn:hover, .edu-cert-btn:focus-visible { border-color: var(--accent); transform: translateY(-1px); outline: none; }
+.edu-cert-thumb { display: block; width: 78px; height: 52px; object-fit: cover; }
+.edu-cert-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(14, 17, 22, 0.45); color: #fff; opacity: 0; transition: opacity .18s ease; }
+.edu-cert-btn:hover .edu-cert-overlay, .edu-cert-btn:focus-visible .edu-cert-overlay { opacity: 1; }
+.cert-modal-backdrop { position: fixed; inset: 0; z-index: 120; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(8, 10, 14, 0.82); backdrop-filter: blur(4px); }
+.cert-modal-content { width: min(960px, 100%); max-height: 92vh; display: flex; flex-direction: column; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); }
+.cert-modal-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+.cert-modal-title { font-family: var(--serif); font-size: 18px; line-height: 1.25; margin: 0; }
+.cert-modal-sub { font-family: var(--sans); font-size: 12.5px; color: var(--mut); margin: 2px 0 0; }
+.cert-modal-close { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--fg); cursor: pointer; flex-shrink: 0; transition: border-color .15s ease, color .15s ease; }
+.cert-modal-close:hover, .cert-modal-close:focus-visible { border-color: var(--accent); color: var(--accent); outline: none; }
+.cert-modal-body { padding: 16px; overflow: auto; display: flex; align-items: center; justify-content: center; }
+.cert-modal-img { width: 100%; height: auto; max-height: calc(92vh - 108px); object-fit: contain; border-radius: 6px; border: 1px solid var(--line); }
 
 /* ---------------- sobre mí ---------------- */
 .about { display: flex; align-items: stretch; gap: 20px; padding: 34px 0 8px; width: 100%; }
@@ -515,7 +530,8 @@ a:hover { color: var(--accent); }
   .pthumb { width: 88px; height: 62px; }
   .pmeta { grid-column: 3; flex-direction: row; flex-wrap: wrap; gap: 14px 26px; align-items: flex-start; }
   .plinks { flex-direction: row; gap: 18px; }
-  .edu-row { grid-template-columns: 1fr; gap: 6px; }
+  .edu-row { grid-template-columns: 1fr; gap: 8px; }
+  .edu-aside { justify-content: space-between; }
   .edu-row .ei { text-align: left; }
   .contact { grid-template-columns: 1fr; gap: 28px; }
 }
