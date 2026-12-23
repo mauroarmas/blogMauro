@@ -299,52 +299,6 @@ export const proyectos = [
       },
     },
   },
-  {
-    slug: 'bodega-los-amaichas',
-    areas: ['datos'],
-    priority: 7,
-    status: 'finalizado',
-    period: { start: '2026-08', end: '2026-11' },
-    role: { mode: 'equipo', teamSize: 4 },
-    hasCaseStudy: false,
-    thumbnail: null,
-    verification: [],
-    stack: ['Power BI', 'Excel', 'KPIs / SCOR', 'TOGAF ADM', 'BPMN', 'Fichas de Procesos', 'Gestión del Conocimiento (SECI)'],
-    i18n: {
-      es: {
-        name: 'Bodega Comunitaria Los Amaichas - Procesos, KPIs y Tablero BI | Relevamiento y Arquitectura Empresarial',
-        context: 'Amaicha del Valle, Tucumán · UTN-FRT (Sistemas de Gestión)',
-        harvard: {
-          organization: 'Bodega Comunitaria Los Amaichas',
-          detail: 'Amaicha del Valle, Tucumán · Sistemas de Gestión (UTN-FRT)',
-          role: 'Analista de Procesos, Arquitectura Empresarial y BI',
-          summary: 'Relevamiento en campo, estandarización de cadena de suministro (SCOR/TOGAF) y tablero de KPIs para planificación por demanda.',
-        },
-        bullets: [
-          'Relevé en terreno la operación de elaboración y venta directa (~5.000 botellas/año y 40 familias productoras), modelando la arquitectura AS-IS / TO-BE bajo TOGAF ADM, procesos de soporte SCOR (Plan, Source, Make, Deliver, Enable), diagramas BPMN, fichas de proceso y transferencia de saberes críticos (KPMG, Wiig y SECI).',
-          'Unifiqué registros dispersos de visitas, ventas, lotes, stock y cupos en un Registro Único Operativo y diseñé un sistema de 10 KPIs en cascada con semáforos en Power BI (quiebres y cobertura de stock, exactitud ≥ 98 %, antigüedad de lotes y conversión turística) para alinear compras y embotellado con la demanda real.',
-        ],
-        problem:
-          'Relevé en terreno la operación de elaboración y venta directa (~5.000 botellas/año y 40 familias productoras), modelando la arquitectura AS-IS / TO-BE bajo TOGAF ADM, procesos de soporte SCOR (Plan, Source, Make, Deliver, Enable), diagramas BPMN, fichas de proceso y transferencia de saberes críticos (KPMG, Wiig y SECI). Unifiqué registros dispersos de visitas, ventas, lotes, stock y cupos en un Registro Único Operativo y diseñé un sistema de 10 KPIs en cascada con semáforos en Power BI (quiebres y cobertura de stock, exactitud ≥ 98 %, antigüedad de lotes y conversión turística) para alinear compras y embotellado con la demanda real.',
-      },
-      en: {
-        name: 'Los Amaichas Community Winery - Processes, KPIs & BI Dashboard | Field Analysis & Enterprise Architecture',
-        context: 'Amaicha del Valle, Tucumán · UTN-FRT (Management Systems)',
-        harvard: {
-          organization: 'Bodega Comunitaria Los Amaichas',
-          detail: 'Amaicha del Valle, Tucumán · Management Systems (UTN-FRT)',
-          role: 'Process, Enterprise Architecture & BI Analyst',
-          summary: 'On-site operational discovery, SCOR/TOGAF supply-chain standardization, and Power BI KPI scorecard for demand-driven planning.',
-        },
-        bullets: [
-          'Conducted on-site discovery across winemaking and direct sales (~5,000 bottles/year across 40 producer families), modeling AS-IS / TO-BE architecture with TOGAF ADM, SCOR processes (Plan, Source, Make, Deliver, Enable), BPMN diagrams, process sheets, and knowledge management frameworks (KPMG, Wiig, SECI).',
-          'Consolidated fragmented visitor, sales, batch, inventory, and quota records into a Unified Operational Registry and designed a 10-KPI cascaded scorecard in Power BI (stockouts, coverage months, ≥ 98% inventory accuracy, batch aging, and visitor conversion) to align production with real demand.',
-        ],
-        problem:
-          'Conducted on-site discovery across winemaking and direct sales (~5,000 bottles/year across 40 producer families), modeling AS-IS / TO-BE architecture with TOGAF ADM, SCOR processes (Plan, Source, Make, Deliver, Enable), BPMN diagrams, process sheets, and knowledge management frameworks (KPMG, Wiig, SECI). Consolidated fragmented visitor, sales, batch, inventory, and quota records into a Unified Operational Registry and designed a 10-KPI cascaded scorecard in Power BI (stockouts, coverage months, ≥ 98% inventory accuracy, batch aging, and visitor conversion) to align production with real demand.',
-      },
-    },
-  },
 ];
 
 export function getProyectoBySlug(slug) {

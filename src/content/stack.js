@@ -1,49 +1,65 @@
-// Competencias técnicas agrupadas por los 5 roles definidos en CV Studio (sin nivel
-// numérico ni porcentual — RF-005). Solo tecnologías y prácticas de alto valor para
-// reclutadores y equipos técnicos.
+// Competencias técnicas agrupadas en los 3 pilares sinérgicos del perfil (sin nivel
+// numérico ni porcentual — RF-005). Orden de lenguajes: TypeScript → Java → Python.
 //
 // `featured: true` marca los chips destacados del Hero.
 
 export const stack = [
-  // 1. Desarrollo (Full-Stack · Enfoque Backend)
-  { name: 'Node.js, NestJS, TypeScript', en: 'Node.js, NestJS, TypeScript', layer: 'desarrollo', featured: true },
-  { name: 'Python, FastAPI', en: 'Python, FastAPI', layer: 'desarrollo', featured: true },
-  { name: 'Java 21, Spring Boot 3', en: 'Java 21, Spring Boot 3', layer: 'desarrollo', featured: true },
-  { name: 'React, Next.js', en: 'React, Next.js', layer: 'desarrollo', featured: true },
-  { name: 'PostgreSQL, MySQL, Redis · Testing (JUnit 5, Cypress, BDD)', en: 'PostgreSQL, MySQL, Redis · Testing (JUnit 5, Cypress, BDD)', layer: 'desarrollo', featured: true },
+  // 1. Desarrollo Backend, Full-Stack & Bases de Datos
+  { name: 'TypeScript', en: 'TypeScript', layer: 'desarrollo', featured: true },
+  { name: 'Node.js & NestJS', en: 'Node.js & NestJS', layer: 'desarrollo', featured: true },
+  { name: 'Java 21 & Spring Boot 3', en: 'Java 21 & Spring Boot 3', layer: 'desarrollo', featured: true },
+  { name: 'Python & FastAPI', en: 'Python & FastAPI', layer: 'desarrollo', featured: true },
+  { name: 'PostgreSQL & MySQL (SQL)', en: 'PostgreSQL & MySQL (SQL)', layer: 'desarrollo', featured: true },
+  { name: 'React & Next.js', en: 'React & Next.js', layer: 'desarrollo', featured: true },
+  { name: 'Prisma, JPA/Hibernate & Flyway', en: 'Prisma, JPA/Hibernate & Flyway', layer: 'desarrollo' },
+  { name: 'Redis & BullMQ', en: 'Redis & BullMQ', layer: 'desarrollo' },
+  { name: 'JUnit 5, Testcontainers & Cypress', en: 'JUnit 5, Testcontainers & Cypress', layer: 'desarrollo' },
 
-  // 2. IA y Automatizaciones
-  { name: 'LangGraph, Sistemas Multiagente', en: 'LangGraph, Multi-Agent Systems', layer: 'ia-automatizaciones', featured: true },
-  { name: 'LLMs, RAG, ChromaDB', en: 'LLMs, RAG, ChromaDB', layer: 'ia-automatizaciones' },
-  { name: 'n8n, Webhooks, Colas (BullMQ)', en: 'n8n, Webhooks, Queues (BullMQ)', layer: 'ia-automatizaciones' },
-  { name: 'Python, TensorFlow / Keras (CNN)', en: 'Python, TensorFlow / Keras (CNN)', layer: 'ia-automatizaciones' },
+  // 2. IA Aplicada y Automatizaciones
+  { name: 'LangGraph & Agentes', en: 'LangGraph & Agents', layer: 'ia-automatizaciones', featured: true },
+  { name: 'LLMs & RAG', en: 'LLMs & RAG', layer: 'ia-automatizaciones' },
+  { name: 'ChromaDB (Vector DB)', en: 'ChromaDB (Vector DB)', layer: 'ia-automatizaciones' },
+  { name: 'n8n, MCP & Webhooks', en: 'n8n, MCP & Webhooks', layer: 'ia-automatizaciones' },
   { name: 'Spec-Driven Development (SDD)', en: 'Spec-Driven Development (SDD)', layer: 'ia-automatizaciones' },
+  { name: 'TensorFlow / Keras (CNN)', en: 'TensorFlow / Keras (CNN)', layer: 'ia-automatizaciones' },
 
-  // 3. Cloud & DevOps
-  { name: 'Docker, Docker Compose', en: 'Docker, Docker Compose', layer: 'cloud-devops', featured: true },
-  { name: 'CI/CD (GitHub Actions)', en: 'CI/CD (GitHub Actions)', layer: 'cloud-devops' },
-  { name: 'AWS, Google Cloud (GCP)', en: 'AWS, Google Cloud (GCP)', layer: 'cloud-devops' },
-  { name: 'Proxmox VE, Linux', en: 'Proxmox VE, Linux', layer: 'cloud-devops' },
-
-  // 4. Redes y Soporte IT
-  { name: 'Redes TCP/IP, VLANs, Routing & Switching', en: 'TCP/IP Networking, VLANs, Routing & Switching', layer: 'redes-soporte-it' },
-  { name: 'Linux y Windows Server (Usuarios y Permisos)', en: 'Linux & Windows Server (Users & Permissions)', layer: 'redes-soporte-it' },
-  { name: 'Seguridad de Red (SDN, Nginx, SSH/TLS)', en: 'Network Security (SDN, Nginx, SSH/TLS)', layer: 'redes-soporte-it' },
-  { name: 'Virtualización y Contenedores (Proxmox, LXC)', en: 'Virtualization & Containers (Proxmox, LXC)', layer: 'redes-soporte-it' },
-
-  // 5. Analista Funcional, BI & Datos
-  { name: 'SQL y Modelado Relacional (PostgreSQL, MySQL)', en: 'SQL & Relational Modeling (PostgreSQL, MySQL)', layer: 'analista-funcional-bi' },
-  { name: 'Power BI, KPIs y OKRs', en: 'Power BI, KPIs & OKRs', layer: 'analista-funcional-bi' },
-  { name: 'Análisis Funcional y Requerimientos (BDD / SDD)', en: 'Functional Analysis & Requirements (BDD / SDD)', layer: 'analista-funcional-bi' },
-  { name: 'Gestión de Proyectos y Procesos (PMBOK, Scrum, Jira)', en: 'Project & Process Management (PMBOK, Scrum, Jira)', layer: 'analista-funcional-bi' },
+  // 3. Cloud, DevOps & Infraestructura
+  { name: 'Docker & Compose', en: 'Docker & Compose', layer: 'cloud-devops', featured: true },
+  { name: 'AWS', en: 'AWS', layer: 'cloud-devops', featured: true },
+  { name: 'GitHub Actions (CI/CD)', en: 'GitHub Actions (CI/CD)', layer: 'cloud-devops' },
+  { name: 'Linux (Debian / Ubuntu)', en: 'Linux (Debian / Ubuntu)', layer: 'cloud-devops' },
+  { name: 'Proxmox VE & LXC', en: 'Proxmox VE & LXC', layer: 'cloud-devops' },
+  { name: 'Nginx, SDN, SSH/TLS & Tailscale', en: 'Nginx, SDN, SSH/TLS & Tailscale', layer: 'cloud-devops' },
 ];
 
 export const STACK_LAYERS = [
-  { key: 'desarrollo', span: 'half', es: 'Desarrollo (Enfoque Backend)', en: 'Development (Backend Focus)' },
-  { key: 'ia-automatizaciones', span: 'half', es: 'IA y Automatizaciones', en: 'AI & Automations' },
-  { key: 'cloud-devops', span: 'third', es: 'Cloud & DevOps', en: 'Cloud & DevOps' },
-  { key: 'redes-soporte-it', span: 'third', es: 'Redes y Soporte IT', en: 'Networking & IT Support' },
-  { key: 'analista-funcional-bi', span: 'third', es: 'Analista Funcional, BI & Datos', en: 'Functional, BI & Data Analyst' },
+  {
+    key: 'desarrollo',
+    es: 'Desarrollo (Enfoque Backend) & Bases de Datos',
+    en: 'Development (Backend Focus) & Databases',
+    subtitle: {
+      es: 'APIs, sistemas multi-tenant (TS → Java → Python), modelado y optimización SQL, colas asíncronas e interfaces web.',
+      en: 'APIs, multi-tenant systems (TS → Java → Python), SQL modeling & optimization, async queues, and web interfaces.',
+    },
+  },
+  {
+    key: 'ia-automatizaciones',
+    es: 'IA Aplicada y Automatizaciones',
+    en: 'Applied AI & Automations',
+    subtitle: {
+      es: 'Sistemas multiagente con RAG y supervisión humana, evaluación de respuestas, MCP y flujos automatizados.',
+      en: 'Human-supervised RAG multi-agent systems, response evaluation, MCP, and automated workflows.',
+    },
+  },
+  {
+    key: 'cloud-devops',
+    es: 'Cloud, DevOps & Infraestructura',
+    en: 'Cloud, DevOps & Infrastructure',
+    subtitle: {
+      es: 'Contenedores, pipelines CI/CD, despliegues en AWS, administración Linux, virtualización y seguridad de red.',
+      en: 'Containers, CI/CD pipelines, AWS deployments, Linux administration, virtualization, and network security.',
+    },
+  },
 ];
 
 // Chips del Hero (RF-003): selección curada, no un slice del array.

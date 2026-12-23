@@ -1,30 +1,31 @@
-// Perfil CV: Desarrollador Full-Stack (Enfoque Backend + IA y Automatizaciones)
-// Unifica vacantes de desarrollo Backend y Full-Stack (Node.js/NestJS, Python/FastAPI, Java/Spring Boot, React/Next.js) con automatizaciones e IA aplicada.
+// Perfil CV: Desarrollador Full-Stack (Enfoque Backend + SQL + IA y Automatizaciones)
+// Orden de lenguajes: TypeScript (NestJS) → Java 21 (Spring Boot 3) → Python (FastAPI).
+// Cubre vacantes Backend / Full-Stack y postulaciones locales de Bases de Datos / DBA Jr. (PostgreSQL y MySQL).
 
 export const perfilCv = {
   id: 'desarrollo',
   order: 1,
   fileSlug: 'desarrollo',
   label: {
-    es: 'Desarrollador Full-Stack (Enfoque Backend)',
-    en: 'Full-Stack Developer (Backend Focus)',
+    es: 'Desarrollador Full-Stack (Enfoque Backend & SQL)',
+    en: 'Full-Stack Developer (Backend & SQL Focus)',
   },
   description: {
-    es: 'Enfocado en desarrollo Backend y Full-Stack con NestJS/TypeScript, Python/FastAPI, Java 21/Spring Boot 3 y React/Next.js, SQL/Redis/BullMQ, Testing (JUnit 5, Testcontainers, BDD, Cypress), Docker e IA/Automatizaciones.',
-    en: 'Focused on Backend and Full-Stack development with NestJS/TypeScript, Python/FastAPI, Java 21/Spring Boot 3, and React/Next.js, SQL/Redis/BullMQ, Testing (JUnit 5, Testcontainers, BDD, Cypress), Docker, and AI/Automations.',
+    es: 'Enfocado en Backend y Full-Stack (TypeScript/NestJS → Java 21/Spring Boot 3 → Python/FastAPI) + React/Next.js, SQL avanzado (PostgreSQL/MySQL, optimización y respaldos), Redis/BullMQ, Testing (JUnit 5, Testcontainers, BDD, Cypress), Docker/AWS e IA.',
+    en: 'Focused on Backend and Full-Stack (TypeScript/NestJS → Java 21/Spring Boot 3 → Python/FastAPI) + React/Next.js, advanced SQL (PostgreSQL/MySQL, optimization & backups), Redis/BullMQ, Testing (JUnit 5, Testcontainers, BDD, Cypress), Docker/AWS, and AI.',
   },
   projects: ['trimia', 'nube-privada', 'gestion-multi-gimnasio', 'guardia-medica'],
   appliedSlugs: ['trimia', 'nube-privada'],
   i18n: {
     es: {
-      role: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Desarrollador Full-Stack (Enfoque Backend) | Node.js (NestJS), Python (FastAPI), Java (Spring Boot), React y SQL',
-      lead: 'Diseño de APIs REST, sistemas transaccionales multi-tenant, workers asíncronos, interfaces web claras y automatizaciones con IA.',
+      role: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Desarrollador Full-Stack (Enfoque Backend) | TypeScript (NestJS), Java (Spring Boot), Python (FastAPI), React y SQL',
+      lead: 'Diseño de APIs REST, sistemas transaccionales multi-tenant, bases de datos SQL optimizadas, workers asíncronos e integraciones con IA.',
       about:
-        'Estudiante de 5.º año de Ingeniería en Sistemas de Información con perfil integral en desarrollo full-stack con foco principal en backend, arquitectura de software y sistemas distribuidos, complementado con infraestructura y automatizaciones con IA generativa. Experiencia práctica construyendo productos digitales de punta a punta: APIs, plataformas transaccionales multi-tenant, flujos asíncronos con colas de mensajería e idempotencia e interfaces web claras, reactivas y accesibles bajo arquitecturas limpias, Spec-Driven Development (SDD) y pruebas unitarias, de integración, BDD, E2E y de carga automatizadas.\n\nComplemento mi perfil técnico con formación en gestión de proyectos (PMBOK, Scrum) y conocimientos en modelado y mejora continua de procesos, gestión de calidad y seguimiento de indicadores (KPIs y OKRs), traduciendo reglas operativas complejas en soluciones confiables, trazables y alineadas con el negocio.',
+        'Estudiante de 5.º año de Ingeniería en Sistemas de Información con perfil integral en desarrollo full-stack con foco principal en backend, arquitectura de software y bases de datos relacionales, complementado con infraestructura y automatizaciones con IA generativa. Experiencia práctica construyendo productos digitales de punta a punta: APIs, plataformas transaccionales multi-tenant, modelado y optimización SQL (PostgreSQL y MySQL), flujos asíncronos con colas de mensajería e interfaces web claras bajo arquitecturas limpias, Spec-Driven Development (SDD) y pruebas unitarias, de integración, BDD, E2E y de carga automatizadas.\n\nComplemento mi perfil técnico con formación en Ingeniería en Sistemas, relevamiento de procesos, gestión ágil (Scrum) y seguimiento de indicadores operativos (KPIs), traduciendo reglas de negocio complejas en soluciones confiables, trazables y listas para producción.',
       harvard: {
-        headline: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Desarrollador Full-Stack (Enfoque Backend) | NestJS · Python · FastAPI · Java 21 · Spring Boot 3 · React · PostgreSQL',
+        headline: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Desarrollador Full-Stack (Enfoque Backend) | TypeScript · NestJS · Java 21 · Spring Boot 3 · Python · FastAPI · React · PostgreSQL / MySQL',
         summary:
-          'Estudiante de 5.º año de Ingeniería en Sistemas de Información con perfil integral en desarrollo full-stack con foco principal en backend, arquitectura de software y sistemas distribuidos, complementado con infraestructura y automatizaciones con IA generativa. Experiencia práctica construyendo productos digitales de punta a punta: APIs, plataformas transaccionales multi-tenant, flujos asíncronos con colas de mensajería e idempotencia e interfaces web claras, reactivas y accesibles bajo arquitecturas limpias, Spec-Driven Development (SDD) y pruebas unitarias, de integración, BDD, E2E y de carga automatizadas.\n\nComplemento mi perfil técnico con formación en gestión de proyectos (PMBOK, Scrum) y conocimientos en modelado y mejora continua de procesos, gestión de calidad y seguimiento de indicadores (KPIs y OKRs), traduciendo reglas operativas complejas en soluciones confiables, trazables y alineadas con el negocio.',
+          'Estudiante de 5.º año de Ingeniería en Sistemas de Información con perfil integral en desarrollo full-stack con foco principal en backend, arquitectura de software y bases de datos relacionales, complementado con infraestructura y automatizaciones con IA generativa. Experiencia práctica construyendo productos digitales de punta a punta: APIs, plataformas transaccionales multi-tenant, modelado y optimización SQL (PostgreSQL y MySQL), flujos asíncronos con colas de mensajería e interfaces web claras bajo arquitecturas limpias, Spec-Driven Development (SDD) y pruebas unitarias, de integración, BDD, E2E y de carga automatizadas.\n\nComplemento mi perfil técnico con formación en Ingeniería en Sistemas, relevamiento de procesos, gestión ágil (Scrum) y seguimiento de indicadores operativos (KPIs), traduciendo reglas de negocio complejas en soluciones confiables, trazables y listas para producción.',
         interests: [
           { title: 'Arquitectura Limpia y dominio', text: 'Modelo reglas de negocio complejas con separación estricta de capas, puertos e interfaces, aislamiento multi-tenant, transacciones ACID y control de concurrencia.' },
           { title: 'Producto punta a punta y asíncrono', text: 'Conecto interfaces claras con APIs, colas de trabajo tolerantes a reintentos (BullMQ, Redis, workers) e integraciones automatizadas con IA bajo control humano.' },
@@ -54,11 +55,11 @@ export const perfilCv = {
         },
         {
           key: 'datos',
-          label: 'Bases de Datos y Caché',
-          harvardLabel: 'Datos y Mensajería',
+          label: 'Bases de Datos SQL y Caché',
+          harvardLabel: 'Bases de Datos SQL y Mensajería',
           items: [
-            'PostgreSQL, MySQL 8, Transacciones ACID y Control de Concurrencia',
-            'Flyway, Prisma, JPA/Hibernate, Redis, MongoDB, ChromaDB',
+            'PostgreSQL, MySQL 8, Modelado Relacional, Índices, Optimización de Consultas, Transacciones ACID y Respaldos',
+            'Flyway, Prisma, JPA/Hibernate, Control de Permisos, Redis, MongoDB, ChromaDB',
           ],
         },
         {
@@ -81,14 +82,14 @@ export const perfilCv = {
       ],
     },
     en: {
-      role: 'Advanced Information Systems Engineering Student & Full-Stack Developer (Backend Focus) | Node.js (NestJS), Python (FastAPI), Java (Spring Boot), React & SQL',
-      lead: 'Designing REST APIs, multi-tenant transactional systems, async workers, responsive web interfaces, and AI automations.',
+      role: 'Advanced Information Systems Engineering Student & Full-Stack Developer (Backend Focus) | TypeScript (NestJS), Java (Spring Boot), Python (FastAPI), React & SQL',
+      lead: 'Designing REST APIs, multi-tenant transactional systems, optimized SQL databases, async workers, and AI integrations.',
       about:
-        'Fifth-year Information Systems Engineering student with a well-rounded profile in full-stack development focused primarily on backend, software architecture, and distributed systems, complemented by infrastructure and generative AI automations. Hands-on experience building end-to-end digital products: APIs, multi-tenant transactional platforms, idempotent asynchronous message-queue workflows, and clear, responsive, accessible web interfaces under Clean Architecture, Spec-Driven Development (SDD), and automated unit, integration, BDD, E2E, and load testing.\n\nComplements this technical background with training in project management (PMBOK, Scrum) and knowledge of process modeling and continuous improvement, quality management, and KPI/OKR tracking to translate complex operational rules into reliable, auditable, business-aligned solutions.',
+        'Fifth-year Information Systems Engineering student with a well-rounded profile in full-stack development focused primarily on backend, software architecture, and relational databases, complemented by infrastructure and generative AI automations. Hands-on experience building end-to-end digital products: APIs, multi-tenant transactional platforms, SQL data modeling and query optimization (PostgreSQL and MySQL), idempotent asynchronous message-queue workflows, and clear web interfaces under Clean Architecture, Spec-Driven Development (SDD), and automated unit, integration, BDD, E2E, and load testing.\n\nComplements this technical background with systems-engineering training in process discovery, Agile delivery (Scrum), and operational KPI tracking to translate complex business rules into reliable, auditable, production-ready solutions.',
       harvard: {
-        headline: 'Advanced Information Systems Engineering Student & Full-Stack Developer (Backend Focus) | NestJS · Python · FastAPI · Java 21 · Spring Boot 3 · React · PostgreSQL',
+        headline: 'Advanced Information Systems Engineering Student & Full-Stack Developer (Backend Focus) | TypeScript · NestJS · Java 21 · Spring Boot 3 · Python · FastAPI · React · PostgreSQL / MySQL',
         summary:
-          'Fifth-year Information Systems Engineering student with a well-rounded profile in full-stack development focused primarily on backend, software architecture, and distributed systems, complemented by infrastructure and generative AI automations. Hands-on experience building end-to-end digital products: APIs, multi-tenant transactional platforms, idempotent asynchronous message-queue workflows, and clear, responsive, accessible web interfaces under Clean Architecture, Spec-Driven Development (SDD), and automated unit, integration, BDD, E2E, and load testing.\n\nComplements this technical background with training in project management (PMBOK, Scrum) and knowledge of process modeling and continuous improvement, quality management, and KPI/OKR tracking to translate complex operational rules into reliable, auditable, business-aligned solutions.',
+          'Fifth-year Information Systems Engineering student with a well-rounded profile in full-stack development focused primarily on backend, software architecture, and relational databases, complemented by infrastructure and generative AI automations. Hands-on experience building end-to-end digital products: APIs, multi-tenant transactional platforms, SQL data modeling and query optimization (PostgreSQL and MySQL), idempotent asynchronous message-queue workflows, and clear web interfaces under Clean Architecture, Spec-Driven Development (SDD), and automated unit, integration, BDD, E2E, and load testing.\n\nComplements this technical background with systems-engineering training in process discovery, Agile delivery (Scrum), and operational KPI tracking to translate complex business rules into reliable, auditable, production-ready solutions.',
         interests: [
           { title: 'Clean Architecture & domain', text: 'I model complex business rules with strict layer boundaries, explicit ports/interfaces, multi-tenant isolation, ACID transactions, and concurrency safety.' },
           { title: 'End-to-end & async products', text: 'I pair clear web interfaces with retry-safe queues (BullMQ, Redis, workers), transactional APIs, and human-supervised AI workflow automations.' },
@@ -118,11 +119,11 @@ export const perfilCv = {
         },
         {
           key: 'datos',
-          label: 'Databases & Caching',
-          harvardLabel: 'Data & Messaging',
+          label: 'SQL Databases & Caching',
+          harvardLabel: 'SQL Databases & Messaging',
           items: [
-            'PostgreSQL, MySQL 8, ACID Transactions & Concurrency Control',
-            'Flyway, Prisma, JPA/Hibernate, Redis, MongoDB, ChromaDB',
+            'PostgreSQL, MySQL 8, Relational Modeling, Indexing, Query Optimization, ACID Transactions & Backups',
+            'Flyway, Prisma, JPA/Hibernate, Access Control, Redis, MongoDB, ChromaDB',
           ],
         },
         {
