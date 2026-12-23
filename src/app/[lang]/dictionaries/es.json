@@ -28,10 +28,9 @@
   },
   "filters": {
     "todos": "Todos",
-    "desarrollo": "Desarrollo",
-    "infraestructura": "Redes y Cloud",
-    "ia": "Inteligencia Artificial",
-    "datos": "Datos y BI",
+    "desarrollo": "Desarrollo & SQL",
+    "ia": "IA & Automatización",
+    "infraestructura": "Cloud & Infraestructura",
     "countOne": "1 proyecto",
     "countMany": "{n} proyectos",
     "empty": "No hay proyectos publicados en esta área todavía."

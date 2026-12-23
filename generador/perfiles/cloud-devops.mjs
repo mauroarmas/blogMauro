@@ -1,4 +1,4 @@
-// Perfil CV: Cloud & DevOps Trainee / Jr. (Linux / Docker / CI-CD / GCP / AWS / Proxmox)
+// Perfil CV: Cloud & DevOps Trainee / Jr. (Linux / Docker / CI-CD / AWS / Proxmox)
 // Orientado a roles de Cloud Engineer Jr., DevOps Trainee/Jr., Platform Engineering e Infraestructura Cloud/Linux.
 
 export const perfilCv = {
@@ -6,23 +6,23 @@ export const perfilCv = {
   order: 3,
   fileSlug: 'cloud-devops',
   label: {
-    es: 'Cloud & DevOps Trainee / Jr.',
-    en: 'Cloud & DevOps Trainee / Jr.',
+    es: 'Cloud & DevOps Jr. (AWS)',
+    en: 'Cloud & DevOps Jr. (AWS)',
   },
   description: {
-    es: 'Enfocado en Linux, Docker/OCI, CI/CD (GitHub Actions), Cloud (AWS / GCP), Proxmox VE/LXC, Redes/Seguridad (SDN, SSH/TLS, Nginx, Tailscale) y Python.',
-    en: 'Focused on Linux, Docker/OCI, CI/CD (GitHub Actions), Cloud (AWS / GCP), Proxmox VE/LXC, Networking/Security (SDN, SSH/TLS, Nginx, Tailscale), and Python.',
+    es: 'Enfocado en AWS, Linux, Docker/OCI, CI/CD (GitHub Actions), Proxmox VE/LXC, Redes/Seguridad (SDN, SSH/TLS, Nginx, Tailscale), SQL y desarrollo (TS/Java/Python).',
+    en: 'Focused on AWS, Linux, Docker/OCI, CI/CD (GitHub Actions), Proxmox VE/LXC, Networking/Security (SDN, SSH/TLS, Nginx, Tailscale), SQL, and software (TS/Java/Python).',
   },
   projects: ['nube-privada', 'trimia', 'gestion-multi-gimnasio', 'guardia-medica'],
   appliedSlugs: ['nube-privada', 'trimia'],
   i18n: {
     es: {
-      role: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Cloud & DevOps Jr. | Linux, Docker, CI/CD (GitHub Actions), Virtualización (Proxmox) y Cloud (AWS / GCP)',
-      lead: 'Automatización de infraestructura, contenedores, pipelines CI/CD y operación de plataformas sobre Linux y nube privada/pública.',
+      role: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Cloud & DevOps Jr. | AWS, Linux, Docker, CI/CD (GitHub Actions) y Virtualización (Proxmox)',
+      lead: 'Automatización de infraestructura, contenedores, pipelines CI/CD y operación de plataformas sobre Linux, nube privada y AWS.',
       about:
         'Estudiante de 5.º año de Ingeniería en Sistemas de Información orientado a infraestructura cloud, prácticas DevOps e ingeniería de plataformas, respaldado por una sólida base en desarrollo y arquitectura de software. Experiencia práctica en administración de servidores Linux, virtualización, orquestación de contenedores y aprovisionamiento automatizado de servicios bajo entornos reproducibles, integración y despliegue continuo (CI/CD), pruebas automatizadas, aislamiento y seguridad de red, y monitoreo de disponibilidad y latencia bajo carga.\n\nComplemento mi perfil técnico con formación en gestión de proyectos (PMBOK, Scrum) y conocimientos en estandarización y mejora continua de procesos, gestión de capacidad y calidad, y seguimiento de indicadores operativos (KPIs y OKRs), asegurando infraestructuras estables, auditables y alineadas con las necesidades reales de operación.',
       harvard: {
-        headline: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Cloud & DevOps Trainee / Jr. | Linux · Docker · CI/CD (GitHub Actions) · AWS / GCP · Proxmox · Python',
+        headline: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Cloud & DevOps Jr. | AWS · Linux · Docker · CI/CD (GitHub Actions) · Proxmox · PostgreSQL / MySQL',
         summary:
           'Estudiante de 5.º año de Ingeniería en Sistemas de Información orientado a infraestructura cloud, prácticas DevOps e ingeniería de plataformas, respaldado por una sólida base en desarrollo y arquitectura de software. Experiencia práctica en administración de servidores Linux, virtualización, orquestación de contenedores y aprovisionamiento automatizado de servicios bajo entornos reproducibles, integración y despliegue continuo (CI/CD), pruebas automatizadas, aislamiento y seguridad de red, y monitoreo de disponibilidad y latencia bajo carga.\n\nComplemento mi perfil técnico con formación en gestión de proyectos (PMBOK, Scrum) y conocimientos en estandarización y mejora continua de procesos, gestión de capacidad y calidad, y seguimiento de indicadores operativos (KPIs y OKRs), asegurando infraestructuras estables, auditables y alineadas con las necesidades reales de operación.',
         interests: [
@@ -47,8 +47,8 @@ export const perfilCv = {
           label: 'Cloud Computing y Virtualización',
           harvardLabel: 'Cloud y Virtualización',
           items: [
+            'Nube Pública: AWS (IAM, EC2, RDS PostgreSQL/MySQL, S3, VPC, CloudWatch · arquitectura y despliegue)',
             'Proxmox VE (Clústeres multi-nodo, Máquinas Virtuales y Contenedores LXC), TrueNAS',
-            'Nube Pública: AWS y Google Cloud Platform (GCP · fundamentos y arquitectura de despliegue)',
             'Modelos de servicio IaaS, PaaS y SaaS, Gestión de capacidad (CPU, RAM y almacenamiento)',
           ],
         },
@@ -66,19 +66,19 @@ export const perfilCv = {
           label: 'Automatización, Datos y Observabilidad',
           harvardLabel: 'Automatización y Datos',
           items: [
-            'Python (FastAPI / workers de orquestación), Scripting, TypeScript/Node.js, Java',
-            'PostgreSQL, MariaDB/MySQL (conexiones cifradas TLS), Redis, Telemetría y latencia p95',
+            'TypeScript/Node.js, Java 21, Python (FastAPI / workers de orquestación y scripting)',
+            'PostgreSQL, MariaDB/MySQL (conexiones TLS, respaldos y optimización), Redis, Telemetría p95',
           ],
         },
       ],
     },
     en: {
-      role: 'Advanced Information Systems Engineering Student & Cloud / DevOps Jr. | Linux, Docker, CI/CD (GitHub Actions), Virtualization (Proxmox) & Cloud (AWS / GCP)',
-      lead: 'Infrastructure automation, container orchestration, CI/CD pipelines, and platform engineering on Linux and private/public cloud.',
+      role: 'Advanced Information Systems Engineering Student & Cloud / DevOps Jr. | AWS, Linux, Docker, CI/CD (GitHub Actions) & Virtualization (Proxmox)',
+      lead: 'Infrastructure automation, container orchestration, CI/CD pipelines, and platform engineering on Linux, private cloud, and AWS.',
       about:
         'Fifth-year Information Systems Engineering student focused on cloud infrastructure, DevOps practices, and platform engineering, backed by a solid foundation in software development and architecture. Hands-on experience in Linux server administration, virtualization, container orchestration, and automated service provisioning across reproducible environments, CI/CD pipelines, automated testing, network isolation and security, and availability and latency monitoring under load.\n\nComplements this technical background with training in project management (PMBOK, Scrum) and knowledge of process standardization and continuous improvement, capacity and quality management, and operational KPI/OKR tracking to deliver stable, auditable infrastructure aligned with real operational needs.',
       harvard: {
-        headline: 'Advanced Information Systems Engineering Student & Cloud / DevOps Trainee / Jr. | Linux · Docker · CI/CD (GitHub Actions) · AWS / GCP · Proxmox · Python',
+        headline: 'Advanced Information Systems Engineering Student & Cloud / DevOps Jr. | AWS · Linux · Docker · CI/CD (GitHub Actions) · Proxmox · PostgreSQL / MySQL',
         summary:
           'Fifth-year Information Systems Engineering student focused on cloud infrastructure, DevOps practices, and platform engineering, backed by a solid foundation in software development and architecture. Hands-on experience in Linux server administration, virtualization, container orchestration, and automated service provisioning across reproducible environments, CI/CD pipelines, automated testing, network isolation and security, and availability and latency monitoring under load.\n\nComplements this technical background with training in project management (PMBOK, Scrum) and knowledge of process standardization and continuous improvement, capacity and quality management, and operational KPI/OKR tracking to deliver stable, auditable infrastructure aligned with real operational needs.',
         interests: [
@@ -103,8 +103,8 @@ export const perfilCv = {
           label: 'Cloud Computing & Virtualization',
           harvardLabel: 'Cloud & Virtualization',
           items: [
+            'Public Cloud: AWS (IAM, EC2, RDS PostgreSQL/MySQL, S3, VPC, CloudWatch · deployment architecture)',
             'Proxmox VE (Multi-Node Clusters, Virtual Machines & LXC Containers), TrueNAS',
-            'Public Cloud: AWS & Google Cloud Platform (GCP · cloud architecture & deployment foundations)',
             'IaaS, PaaS & SaaS Provisioning, Capacity Accounting (CPU, RAM & Shared Storage)',
           ],
         },
@@ -122,8 +122,8 @@ export const perfilCv = {
           label: 'Automation, Databases & Observability',
           harvardLabel: 'Automation & Data',
           items: [
-            'Python (FastAPI / Async Orchestration Workers), Scripting, TypeScript/Node.js, Java',
-            'PostgreSQL, MariaDB/MySQL (TLS Encrypted Connections), Redis, Telemetry & p95 Benchmarks',
+            'TypeScript/Node.js, Java 21, Python (FastAPI / Async Orchestration Workers & Scripting)',
+            'PostgreSQL, MariaDB/MySQL (TLS Connections, Backups & Optimization), Redis, p95 Telemetry',
           ],
         },
       ],
@@ -159,7 +159,7 @@ export const perfilCv = {
             role: 'Arquitectura Contenerizada, Integraciones y Backend · Tesis de grado (UTN-FRT)',
           },
           bullets: [
-            'Orquesté un entorno multi-contenedor sobre Linux con Docker Compose (NestJS, React, PostgreSQL, Redis/BullMQ, ChromaDB y n8n) expuesto de forma segura por HTTPS mediante Tailscale Funnel, preparando la arquitectura objetivo de despliegue en Google Cloud Platform (GCP).',
+            'Orquesté un entorno multi-contenedor sobre Linux con Docker Compose (NestJS, React, PostgreSQL, Redis/BullMQ, ChromaDB y n8n) expuesto de forma segura por HTTPS mediante Tailscale Funnel, preparando la arquitectura objetivo de despliegue en AWS.',
             'Implementé colas de mensajería resilientes a caídas externas con reintentos acotados e idempotencia, webhooks autenticados y monitoreo de latencia, disponibilidad y consumo.',
           ],
         },
@@ -168,7 +168,7 @@ export const perfilCv = {
             role: 'Containerized Architecture, Integrations & Backend · Degree Thesis (UTN-FRT)',
           },
           bullets: [
-            'Orchestrated a multi-container Linux stack via Docker Compose (NestJS, React, PostgreSQL, Redis/BullMQ, ChromaDB, and n8n) securely exposed over HTTPS through Tailscale Funnel, designed for target deployment on Google Cloud Platform (GCP).',
+            'Orchestrated a multi-container Linux stack via Docker Compose (NestJS, React, PostgreSQL, Redis/BullMQ, ChromaDB, and n8n) securely exposed over HTTPS through Tailscale Funnel, designed for target deployment on AWS.',
             'Engineered outage-resilient BullMQ/Redis job queues with bounded retries and idempotency, authenticated webhooks, and service latency and cost telemetry.',
           ],
         },

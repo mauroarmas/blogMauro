@@ -106,14 +106,6 @@ function IconOrbit() {
   );
 }
 
-function IconWindow() {
-  return (
-    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round">
-      <rect x="3" y="4" width="18" height="16" rx="2" /><path d="M3 9h18M9 20V9" />
-    </svg>
-  );
-}
-
 function IconDb() {
   return (
     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round">
@@ -184,14 +176,6 @@ function IconLoop() {
   );
 }
 
-function IconPlug() {
-  return (
-    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M9 2.5v5M15 2.5v5M6.5 7.5h11v3.5a5.5 5.5 0 0 1-11 0V7.5ZM12 16.5v5" />
-    </svg>
-  );
-}
-
 function IconNodes() {
   return (
     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round">
@@ -227,33 +211,30 @@ const FORMACION_ICON = {
 
 // Un ícono por tecnología (se reusa en los chips del Hero y en la sección Stack).
 const TECH_ICON = {
-  // Desarrollo
-  'Node.js, NestJS, TypeScript': IconServer,
-  'Python, FastAPI': IconBolt,
-  'Java 21, Spring Boot 3': IconHex,
-  'React, Next.js': IconOrbit,
-  'PostgreSQL, MySQL, Redis · Testing (JUnit 5, Cypress, BDD)': IconDb,
-  // IA y Automatizaciones
-  'LangGraph, Sistemas Multiagente': IconLink,
-  'LLMs, RAG, ChromaDB': IconBook,
-  'n8n, Webhooks, Colas (BullMQ)': IconNodes,
-  'Python, TensorFlow / Keras (CNN)': IconBolt,
+  // Desarrollo & Bases de Datos
+  'TypeScript': IconCode,
+  'Node.js & NestJS': IconServer,
+  'Java 21 & Spring Boot 3': IconHex,
+  'Python & FastAPI': IconBolt,
+  'PostgreSQL & MySQL (SQL)': IconDb,
+  'React & Next.js': IconOrbit,
+  'Prisma, JPA/Hibernate & Flyway': IconLayers,
+  'Redis & BullMQ': IconNodes,
+  'JUnit 5, Testcontainers & Cypress': IconCheckSquare,
+  // IA Aplicada y Automatizaciones
+  'LangGraph & Agentes': IconLink,
+  'LLMs & RAG': IconBook,
+  'ChromaDB (Vector DB)': IconBraces,
+  'n8n, MCP & Webhooks': IconNodes,
   'Spec-Driven Development (SDD)': IconCode,
-  // Cloud & DevOps
-  'Docker, Docker Compose': IconCube,
-  'CI/CD (GitHub Actions)': IconLoop,
-  'AWS, Google Cloud (GCP)': IconCloud,
-  'Proxmox VE, Linux': IconLayers,
-  // Redes y Soporte IT
-  'Redes TCP/IP, VLANs, Routing & Switching': IconNetwork,
-  'Linux y Windows Server (Usuarios y Permisos)': IconTerminal,
-  'Seguridad de Red (SDN, Nginx, SSH/TLS)': IconServer,
-  'Virtualización y Contenedores (Proxmox, LXC)': IconLayers,
-  // Analista Funcional, BI & Datos
-  'SQL y Modelado Relacional (PostgreSQL, MySQL)': IconDb,
-  'Power BI, KPIs y OKRs': IconWindow,
-  'Análisis Funcional y Requerimientos (BDD / SDD)': IconCheckSquare,
-  'Gestión de Proyectos y Procesos (PMBOK, Scrum, Jira)': IconLoop,
+  'TensorFlow / Keras (CNN)': IconBolt,
+  // Cloud, DevOps & Infraestructura
+  'Docker & Compose': IconCube,
+  'AWS': IconCloud,
+  'GitHub Actions (CI/CD)': IconLoop,
+  'Linux (Debian / Ubuntu)': IconTerminal,
+  'Proxmox VE & LXC': IconLayers,
+  'Nginx, SDN, SSH/TLS & Tailscale': IconNetwork,
 };
 
 export function generateStaticParams() {
@@ -408,21 +389,24 @@ export default async function Home({ params }) {
           <span className="l"></span>
           <span className="c mono">{dict.sections.stackNote}</span>
         </div>
-        <div className="stack-grid stack-grid-roles">
+        <div className="stack-list">
           {STACK_LAYERS.map((layer) => {
             const items = stack.filter((s) => s.layer === layer.key);
             if (items.length === 0) return null;
-            const spanClass = layer.span === 'half' ? ' layer-half' : ' layer-third';
+            const subtitle = layer.subtitle?.[lang] || layer.subtitle?.es;
             return (
-              <div className={`layer${spanClass}`} key={layer.key}>
-                <h3>{layer[lang] || layer.es}</h3>
-                <ul>
+              <div className="stack-band" key={layer.key}>
+                <div className="stack-band-head">
+                  <h3>{layer[lang] || layer.es}</h3>
+                  {subtitle && <p className="stack-band-sub">{subtitle}</p>}
+                </div>
+                <ul className="stack-items">
                   {items.map((s) => {
                     const LayerIcon = TECH_ICON[s.name];
                     return (
                       <li key={s.name}>
                         {LayerIcon && <LayerIcon />}
-                        {s[lang] || s.name}
+                        <span>{s[lang] || s.name}</span>
                       </li>
                     );
                   })}

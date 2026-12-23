@@ -6,23 +6,23 @@ export const perfilCv = {
   order: 2,
   fileSlug: 'ia-automatizaciones',
   label: {
-    es: 'IA, Visión y Automatizaciones',
-    en: 'AI, Vision & Automation',
+    es: 'IA Aplicada y Automatizaciones',
+    en: 'Applied AI & Automation',
   },
   description: {
-    es: 'Enfocado en Sistemas Multiagente (LangGraph), RAG (ChromaDB), LLMs, Automatización (n8n/Docker/Linux), Python y Visión por Computadora (CNN/Transfer Learning).',
-    en: 'Focused on Multi-Agent Systems (LangGraph), RAG (ChromaDB), LLMs, Automation (n8n/Docker/Linux), Python, and Computer Vision (CNN/Transfer Learning).',
+    es: 'Enfocado en Sistemas Multiagente (LangGraph), RAG (ChromaDB), LLMs, Automatización (n8n/MCP), TypeScript/NestJS, Python/FastAPI, SQL y Docker/AWS.',
+    en: 'Focused on Multi-Agent Systems (LangGraph), RAG (ChromaDB), LLMs, Automation (n8n/MCP), TypeScript/NestJS, Python/FastAPI, SQL, and Docker/AWS.',
   },
   projects: ['trimia', 'clasificacion-aves-cnn', 'nube-privada', 'guardia-medica'],
   appliedSlugs: ['trimia', 'nube-privada'],
   i18n: {
     es: {
-      role: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Desarrollador de IA Aplicada, Visión y Automatizaciones | Python, Agentes, LLMs, CNN y Docker',
-      lead: 'Agentes de IA en producción con supervisión humana, visión por computadora en Python y automatización desplegable sobre Linux/Docker.',
+      role: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Desarrollador de IA Aplicada y Automatizaciones | TypeScript, Python, Agentes, RAG y Docker',
+      lead: 'Agentes de IA en producción con supervisión humana, integraciones asíncronas y automatización desplegable sobre Linux, Docker y AWS.',
       about:
         'Estudiante de 5.º año de Ingeniería en Sistemas de Información enfocado en inteligencia artificial aplicada, automatización de flujos operativos y visión por computadora, respaldado por una base integral en arquitectura de software e infraestructura sobre Linux y contenedores. Experiencia práctica diseñando y desplegando sistemas multiagente con supervisión humana, recuperación de conocimiento controlada por permisos, integraciones conversacionales asíncronas y modelos de clasificación de imágenes, aplicando arquitecturas limpias, Spec-Driven Development (SDD), auditoría rigurosa de calidad de datos y monitoreo de costos y latencia.\n\nComplemento mi perfil técnico e investigativo con formación en gestión de proyectos (PMBOK, Scrum) y conocimientos en relevamiento y mejora continua de procesos, gestión de calidad y seguimiento de indicadores (KPIs y OKRs), priorizando soluciones de IA trazables, seguras y con retorno medible en operaciones reales.',
       harvard: {
-        headline: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Desarrollador de IA Aplicada | Python · LangGraph · LLMs · CNN · Docker · Linux',
+        headline: 'Estudiante avanzado de Ingeniería en Sistemas de Información y Desarrollador de IA Aplicada | TypeScript · Python · LangGraph · RAG · n8n · Docker · AWS',
         summary:
           'Estudiante de 5.º año de Ingeniería en Sistemas de Información enfocado en inteligencia artificial aplicada, automatización de flujos operativos y visión por computadora, respaldado por una base integral en arquitectura de software e infraestructura sobre Linux y contenedores. Experiencia práctica diseñando y desplegando sistemas multiagente con supervisión humana, recuperación de conocimiento controlada por permisos, integraciones conversacionales asíncronas y modelos de clasificación de imágenes, aplicando arquitecturas limpias, Spec-Driven Development (SDD), auditoría rigurosa de calidad de datos y monitoreo de costos y latencia.\n\nComplemento mi perfil técnico e investigativo con formación en gestión de proyectos (PMBOK, Scrum) y conocimientos en relevamiento y mejora continua de procesos, gestión de calidad y seguimiento de indicadores (KPIs y OKRs), priorizando soluciones de IA trazables, seguras y con retorno medible en operaciones reales.',
         interests: [
@@ -58,28 +58,28 @@ export const perfilCv = {
           label: 'Backend, Colas y Persistencia',
           harvardLabel: 'Backend y Datos',
           items: [
-            'Python, FastAPI, TypeScript, Node.js, NestJS, React',
-            'PostgreSQL, Prisma, Redis, BullMQ (Colas Asíncronas), MySQL, MongoDB',
+            'TypeScript, Node.js, NestJS, Java 21 (Spring Boot), Python, FastAPI, React',
+            'PostgreSQL, MySQL, Prisma, Redis, BullMQ (Colas Asíncronas), MongoDB',
           ],
         },
         {
           key: 'cloud',
-          label: 'Infraestructura, Calidad y Documentación',
-          harvardLabel: 'Infraestructura y Calidad',
+          label: 'Cloud, Infraestructura y Calidad',
+          harvardLabel: 'Cloud, Infraestructura y Calidad',
           items: [
-            'Linux, Docker, Docker Compose, Proxmox VE, Tailscale, GitHub Actions (CI/CD)',
+            'AWS, Linux, Docker, Docker Compose, Proxmox VE, Tailscale, GitHub Actions (CI/CD)',
             'Pruebas unitarias/E2E y BDD, validación experimental, documentación técnica y KPIs',
           ],
         },
       ],
     },
     en: {
-      role: 'Advanced Information Systems Engineering Student & Applied AI, Computer Vision & Automation Developer | Python, Agents, LLMs, CNN & Docker',
-      lead: 'Production-minded AI agents with human oversight, computer vision in Python, and Linux/Docker automation.',
+      role: 'Advanced Information Systems Engineering Student & Applied AI & Automation Developer | TypeScript, Python, Agents, RAG & Docker',
+      lead: 'Production-minded AI agents with human oversight, async integrations, and Linux/Docker/AWS automation.',
       about:
         'Fifth-year Information Systems Engineering student focused on applied artificial intelligence, operational workflow automation, and computer vision, backed by a well-rounded foundation in software architecture and Linux containerized infrastructure. Hands-on experience designing and deploying human-supervised multi-agent systems, permission-governed knowledge retrieval, asynchronous conversational integrations, and image classification models using Clean Architecture, Spec-Driven Development (SDD), rigorous data-quality auditing, and cost and latency telemetry.\n\nComplements this technical and applied-research background with training in project management (PMBOK, Scrum) and knowledge of process discovery and continuous improvement, quality management, and KPI/OKR tracking, prioritizing traceable, governed AI solutions with measurable operational impact.',
       harvard: {
-        headline: 'Advanced Information Systems Engineering Student & Applied AI Developer | Python · LangGraph · LLMs · CNN · Docker · Linux',
+        headline: 'Advanced Information Systems Engineering Student & Applied AI Developer | TypeScript · Python · LangGraph · RAG · n8n · Docker · AWS',
         summary:
           'Fifth-year Information Systems Engineering student focused on applied artificial intelligence, operational workflow automation, and computer vision, backed by a well-rounded foundation in software architecture and Linux containerized infrastructure. Hands-on experience designing and deploying human-supervised multi-agent systems, permission-governed knowledge retrieval, asynchronous conversational integrations, and image classification models using Clean Architecture, Spec-Driven Development (SDD), rigorous data-quality auditing, and cost and latency telemetry.\n\nComplements this technical and applied-research background with training in project management (PMBOK, Scrum) and knowledge of process discovery and continuous improvement, quality management, and KPI/OKR tracking, prioritizing traceable, governed AI solutions with measurable operational impact.',
         interests: [
@@ -115,16 +115,16 @@ export const perfilCv = {
           label: 'Backend, Queues & Persistence',
           harvardLabel: 'Backend & Data',
           items: [
-            'Python, FastAPI, TypeScript, Node.js, NestJS, React',
-            'PostgreSQL, Prisma, Redis, BullMQ (Async Queues), MySQL, MongoDB',
+            'TypeScript, Node.js, NestJS, Java 21 (Spring Boot), Python, FastAPI, React',
+            'PostgreSQL, MySQL, Prisma, Redis, BullMQ (Async Queues), MongoDB',
           ],
         },
         {
           key: 'cloud',
-          label: 'Infrastructure, Quality & Documentation',
-          harvardLabel: 'Infrastructure & Quality',
+          label: 'Cloud, Infrastructure & Quality',
+          harvardLabel: 'Cloud, Infrastructure & Quality',
           items: [
-            'Linux, Docker, Docker Compose, Proxmox VE, Tailscale, GitHub Actions (CI/CD)',
+            'AWS, Linux, Docker, Docker Compose, Proxmox VE, Tailscale, GitHub Actions (CI/CD)',
             'Unit/E2E & BDD testing, experimental validation, technical documentation & KPIs',
           ],
         },

@@ -192,8 +192,6 @@ test('Todos los perfiles CV especializados paginan sin desbordes en Moderno y Ha
     'desarrollo',
     'ia-automatizaciones',
     'cloud-devops',
-    'redes-soporte-it',
-    'analista-funcional-bi',
   ];
   assert.deepEqual(base.profiles.map(p => p.id), expectedCoreIds);
 
@@ -225,17 +223,18 @@ test('Todos los perfiles CV especializados paginan sin desbordes en Moderno y Ha
       assert.match(extracted, term, `Falta "${term}" en Harvard para desarrollo`);
     }
 
-    // Verificar extracción ATS en ambos formatos para el perfil Redes, Sistemas y Soporte IT
+    // Verificar extracción ATS en ambos formatos para el perfil Cloud & DevOps (AWS)
     for (const format of ['modern', 'harvard']) {
-      const redesModel = await loadContent({ profile: 'redes-soporte-it', locale: 'es', format, photo: false });
-      await page.setContent(await renderCv(redesModel));
+      const cloudModel = await loadContent({ profile: 'cloud-devops', locale: 'es', format, photo: false });
+      await page.setContent(await renderCv(cloudModel));
       await page.waitForFunction(() => window.__CV_READY || window.__CV_ERROR);
-      const redesPdf = await page.pdf({ format: 'A4', preferCSSPageSize: true, printBackground: true, tagged: true, outline: true });
-      assert.ok(redesPdf.byteLength < 1024 * 1024, `El PDF ${format} sin foto debe ser liviano para portales ATS`);
-      const redesText = (await extractDocument(redesPdf, { type: 'application/pdf' })).text;
-      for (const term of [/Estudiante avanzado de Ingeniería en Sistemas de Información/, /Linux/, /Windows Server/, /Cisco Packet Tracer/, /VLANs/, /Proxmox/, /SDN/]) {
-        assert.match(redesText, term, `Falta "${term}" en ${format} para redes-soporte-it`);
+      const cloudPdf = await page.pdf({ format: 'A4', preferCSSPageSize: true, printBackground: true, tagged: true, outline: true });
+      assert.ok(cloudPdf.byteLength < 1024 * 1024, `El PDF ${format} sin foto debe ser liviano para portales ATS`);
+      const cloudText = (await extractDocument(cloudPdf, { type: 'application/pdf' })).text;
+      for (const term of [/Estudiante avanzado de Ingeniería en Sistemas de Información/, /AWS/, /Linux/, /Docker/, /GitHub Actions/, /Proxmox/, /SDN/]) {
+        assert.match(cloudText, term, `Falta "${term}" en ${format} para cloud-devops`);
       }
+      assert.doesNotMatch(cloudText, /Google Cloud|GCP/, `No debe aparecer GCP en ${format} para cloud-devops`);
     }
   } finally {
     await browser.close();
@@ -257,7 +256,7 @@ test('Servidor local: rutas acotadas, origen y token obligatorios para exportar'
     assert.equal(contentRes.status, 200);
     const contentJson = await contentRes.json();
     assert.equal(contentJson.activeProfile.id, 'desarrollo');
-    assert.equal(contentJson.profiles.length, 6);
+    assert.equal(contentJson.profiles.length, 4);
 
     assert.equal((await fetch(app.url + '/generador/lib/content.mjs')).status, 404);
     assert.equal((await fetch(app.url + '/public/cv/CV-Armas_Maurov2.pdf')).status, 404);
@@ -317,7 +316,7 @@ test('Panel: selector de perfiles CV, vista previa, opciones y descarga funciona
     // Cambiar a un perfil especializado aplica su propia selección de proyectos y textos
     await page.selectOption('#profile', 'desarrollo');
     await page.locator('#download:not([disabled])').waitFor();
-    assert.match(await page.locator('#active-profile-badge').textContent(), /Full-Stack Developer \(Backend Focus\)/);
+    assert.match(await page.locator('#active-profile-badge').textContent(), /Full-Stack Developer \(Backend & SQL Focus\)/);
     assert.match(await page.locator('#profile-source').textContent(), /generador\/perfiles\/desarrollo\.mjs/);
     assert.match(await page.locator('#selection-count').textContent(), /4 \/ 7/);
 

@@ -1,6 +1,5 @@
 // Repositorio maestro de identidad y presentación general para CV Studio.
-// Este archivo es independiente de `src/content/perfil.js` (web pública): podés
-// ampliar o detallar acá todo tu recorrido sin alterar el portafolio online.
+// Independiente de `src/content/perfil.js` (web pública).
 
 export const identidad = {
   fullName: 'Mauro Nahuel Armas',
@@ -11,45 +10,45 @@ export const identidad = {
 export const perfil = {
   es: {
     name: 'Mauro Armas',
-    role: 'Estudiante avanzado de Ingeniería en Sistemas de Información | Desarrollo Full-Stack, Infraestructura, Automatizaciones e IA',
+    role: 'Estudiante avanzado de Ingeniería en Sistemas de Información | Desarrollo Full-Stack (Enfoque Backend), IA Aplicada, Bases de Datos SQL y Cloud (AWS)',
     location: 'San Miguel de Tucumán, Argentina',
     languages: ['Español · nativo', 'Inglés · intermedio'],
-    lead: 'Enfoque en desarrollo y arquitectura de software, infraestructura y automatización de procesos de negocio.',
+    lead: 'Desarrollo de aplicaciones y APIs (TypeScript, Java y Python), agentes de IA, bases de datos relacionales e infraestructura sobre Linux, contenedores y AWS.',
     about:
-      'Estudiante de 5.º año de Ingeniería en Sistemas de Información con perfil integral en desarrollo full-stack, arquitectura de software e infraestructura. Experiencia práctica en el diseño y despliegue de sistemas web y APIs bajo arquitecturas limpias, Spec-Driven Development (SDD) y pruebas unitarias y E2E automatizadas, además de administración de servidores Linux, virtualización, contenedores y automatizaciones con IA generativa.\n\nComplemento mi perfil técnico con formación en gestión de proyectos (PMBOK, Scrum) y conocimientos en definición y mejora continua de procesos, fichas de procesos, gestión de calidad y seguimiento de indicadores (KPIs y OKRs), lo que me permite alinear las soluciones tecnológicas con las necesidades reales del negocio.',
+      'Estudiante de 5.º año de Ingeniería en Sistemas de Información enfocado en desarrollo full-stack con prioridad en backend, inteligencia artificial aplicada, bases de datos relacionales e infraestructura cloud. Experiencia práctica en el diseño, construcción y despliegue de aplicaciones web, APIs transaccionales y sistemas multiagente con RAG bajo arquitecturas limpias, Spec-Driven Development (SDD), modelado y optimización SQL (PostgreSQL y MySQL), pruebas unitarias, BDD y E2E automatizadas, administración Linux y contenedores.\n\nComplemento mi perfil técnico con formación en Ingeniería en Sistemas, relevamiento y mejora de procesos, gestión ágil (Scrum) y definición de indicadores operativos (KPIs), alineando decisiones de arquitectura, datos e infraestructura con necesidades reales de operación.',
     email: 'mauro.armas14@gmail.com',
     github: 'https://github.com/mauroarmas',
     linkedin: 'https://www.linkedin.com/in/mauro-armas/',
     harvard: {
-      headline: 'Estudiante avanzado de Ingeniería en Sistemas de Información | Desarrollo de Software | Automatizaciones con IA | Infraestructura',
+      headline: 'Estudiante avanzado de Ingeniería en Sistemas de Información | Desarrollo Backend & Full-Stack | IA Aplicada | SQL | Cloud (AWS)',
       summary:
-        'Estudiante de 5.º año de Ingeniería en Sistemas de Información con perfil integral en desarrollo full-stack, arquitectura de software e infraestructura. Experiencia práctica en el diseño y despliegue de sistemas web y APIs bajo arquitecturas limpias, Spec-Driven Development (SDD) y pruebas unitarias y E2E automatizadas, además de administración de servidores Linux, virtualización, contenedores y automatizaciones con IA generativa.\n\nComplemento mi perfil técnico con formación en gestión de proyectos (PMBOK, Scrum) y conocimientos en definición y mejora continua de procesos, fichas de procesos, gestión de calidad y seguimiento de indicadores (KPIs y OKRs), lo que me permite alinear las soluciones tecnológicas con las necesidades reales del negocio.',
+        'Estudiante de 5.º año de Ingeniería en Sistemas de Información enfocado en desarrollo full-stack con prioridad en backend, inteligencia artificial aplicada, bases de datos relacionales e infraestructura cloud. Experiencia práctica en el diseño, construcción y despliegue de aplicaciones web, APIs transaccionales y sistemas multiagente con RAG bajo arquitecturas limpias, Spec-Driven Development (SDD), modelado y optimización SQL (PostgreSQL y MySQL), pruebas unitarias, BDD y E2E automatizadas, administración Linux y contenedores.\n\nComplemento mi perfil técnico con formación en Ingeniería en Sistemas, relevamiento y mejora de procesos, gestión ágil (Scrum) y definición de indicadores operativos (KPIs), alineando decisiones de arquitectura, datos e infraestructura con necesidades reales de operación.',
       interests: [
-        { title: 'Procesos y requerimientos', text: 'Analizo cómo trabaja una organización: relevo requerimientos, modelo procesos y detecto cuellos de botella o conocimiento no documentado. Documento decisiones y defino métricas (KPIs) para orientar soluciones hacia objetivos operativos medibles.' },
-        { title: 'Arquitectura pragmática e IA aplicada', text: 'Exploro automatización, flujos de datos y agentes de IA/RAG, priorizando control, trazabilidad y validación humana. Me interesa aplicar tecnología cuando resuelve un problema concreto y su impacto puede medirse.' },
-        { title: 'Infraestructura y soluciones tecnológicas', text: 'Experimento con virtualización, contenedores y redes privadas (Proxmox, Docker, Tailscale). Interés en diseñar, implementar y validar soluciones tecnológicas que respondan a necesidades reales.' },
+        { title: 'Backend, arquitectura y bases de datos SQL', text: 'Diseño APIs y sistemas multi-tenant en TypeScript (NestJS), Java (Spring Boot) y Python (FastAPI), priorizando modelado relacional, transacciones ACID, optimización de consultas y respaldos.' },
+        { title: 'IA aplicada y automatización con control', text: 'Construyo ecosistemas multiagente con RAG y flujos asíncronos (LangGraph, n8n, BullMQ/Redis) con supervisión humana, idempotencia y monitoreo de latencia y costos.' },
+        { title: 'Cloud, contenedores e infraestructura', text: 'Opero plataformas reproducibles con Linux, Docker, GitHub Actions (CI/CD), virtualización (Proxmox VE) y AWS bajo prácticas de seguridad y aislamiento de red.' },
       ],
     },
   },
   en: {
     name: 'Mauro Armas',
-    role: 'Advanced Information Systems Engineering Student | Full-Stack Development, Infrastructure, Automations & AI',
+    role: 'Advanced Information Systems Engineering Student | Full-Stack Development (Backend Focus), Applied AI, SQL Databases & Cloud (AWS)',
     location: 'San Miguel de Tucumán, Argentina',
     languages: ['Spanish · native', 'English · intermediate'],
-    lead: 'Focus on software development and architecture, infrastructure, and business process automation.',
+    lead: 'Application and API development (TypeScript, Java, and Python), AI agents, relational databases, and Linux/Docker/AWS infrastructure.',
     about:
-      'Fifth-year Information Systems Engineering student with a well-rounded profile across full-stack development, software architecture, and infrastructure. Hands-on experience designing and deploying web systems and APIs using Clean Architecture, Spec-Driven Development (SDD), and automated unit and E2E testing, alongside Linux server administration, virtualization, containers, and generative AI automations.\n\nComplements this technical background with training in project management (PMBOK, Scrum) and knowledge of process definition and continuous improvement, process sheets, quality management, and KPI/OKR tracking to align software solutions with real business needs.',
+      'Fifth-year Information Systems Engineering student focused on backend-first full-stack development, applied artificial intelligence, relational databases, and cloud infrastructure. Hands-on experience designing, building, and deploying web applications, transactional APIs, and RAG multi-agent systems using Clean Architecture, Spec-Driven Development (SDD), SQL modeling and query optimization (PostgreSQL and MySQL), automated unit, BDD, and E2E testing, Linux administration, and containers.\n\nComplements this technical foundation with systems-engineering training in process discovery, Agile delivery (Scrum), and operational KPI tracking to align architecture, data, and infrastructure decisions with real business needs.',
     email: 'mauro.armas14@gmail.com',
     github: 'https://github.com/mauroarmas',
     linkedin: 'https://www.linkedin.com/in/mauro-armas/',
     harvard: {
-      headline: 'Advanced Information Systems Engineering Student | Software Development | AI Automations | Infrastructure',
+      headline: 'Advanced Information Systems Engineering Student | Backend & Full-Stack Development | Applied AI | SQL | Cloud (AWS)',
       summary:
-        'Fifth-year Information Systems Engineering student with a well-rounded profile across full-stack development, software architecture, and infrastructure. Hands-on experience designing and deploying web systems and APIs using Clean Architecture, Spec-Driven Development (SDD), and automated unit and E2E testing, alongside Linux server administration, virtualization, containers, and generative AI automations.\n\nComplements this technical background with training in project management (PMBOK, Scrum) and knowledge of process definition and continuous improvement, process sheets, quality management, and KPI/OKR tracking to align software solutions with real business needs.',
+        'Fifth-year Information Systems Engineering student focused on backend-first full-stack development, applied artificial intelligence, relational databases, and cloud infrastructure. Hands-on experience designing, building, and deploying web applications, transactional APIs, and RAG multi-agent systems using Clean Architecture, Spec-Driven Development (SDD), SQL modeling and query optimization (PostgreSQL and MySQL), automated unit, BDD, and E2E testing, Linux administration, and containers.\n\nComplements this technical foundation with systems-engineering training in process discovery, Agile delivery (Scrum), and operational KPI tracking to align architecture, data, and infrastructure decisions with real business needs.',
       interests: [
-        { title: 'Processes & requirements', text: 'I analyze how an organization operates: I gather requirements, model processes, and identify bottlenecks or undocumented knowledge. I document decisions and define metrics (KPIs) to align solutions with measurable operational goals.' },
-        { title: 'Pragmatic architecture & applied AI', text: 'I explore automation, data flows, and AI/RAG agents, prioritizing control, traceability, and human validation. I focus on applying technology when it solves a concrete problem and its impact can be measured.' },
-        { title: 'Infrastructure & tech solutions', text: 'I experiment with virtualization, containers, and private networking (Proxmox, Docker, Tailscale), with an interest in designing, implementing, and validating technological solutions that address real needs.' },
+        { title: 'Backend, architecture & SQL databases', text: 'I design APIs and multi-tenant systems in TypeScript (NestJS), Java (Spring Boot), and Python (FastAPI), prioritizing relational modeling, ACID transactions, query optimization, and backups.' },
+        { title: 'Governed applied AI & automation', text: 'I build RAG multi-agent systems and async pipelines (LangGraph, n8n, BullMQ/Redis) with human-in-the-loop oversight, idempotency, and latency/cost telemetry.' },
+        { title: 'Cloud, containers & infrastructure', text: 'I run reproducible stacks across Linux, Docker, GitHub Actions CI/CD, private cloud (Proxmox VE), and AWS with network isolation and security controls.' },
       ],
     },
   },
