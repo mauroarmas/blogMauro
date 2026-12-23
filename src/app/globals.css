@@ -450,8 +450,11 @@ a:hover { color: var(--accent); }
 
 /* ---------------- stack ---------------- */
 .stack-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-2); margin-top: 22px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.stack-grid-roles { grid-template-columns: repeat(6, 1fr); }
 .layer { background: var(--bg); padding: 24px 22px 26px; }
-.layer h3 { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: var(--fg-2); margin: 0 0 4px; }
+.layer.layer-half { grid-column: span 3; }
+.layer.layer-third { grid-column: span 2; }
+.layer h3 { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: var(--fg-2); margin: 0 0 14px; }
 .layer .lnote { font-size: 10.5px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--accent); opacity: .75; margin: 0 0 16px; }
 .layer ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 9px; }
 .layer li { font-size: 12.5px; color: var(--mut); display: flex; align-items: center; gap: 9px; }
@@ -517,8 +520,16 @@ a:hover { color: var(--accent); }
 }
 
 /* ---------------- responsive ---------------- */
-@media (max-width: 900px) { .stack-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) { .stack-grid { grid-template-columns: 1fr; } }
+@media (max-width: 900px) {
+  .stack-grid, .stack-grid-roles { grid-template-columns: repeat(2, 1fr); }
+  .layer.layer-half, .layer.layer-third { grid-column: span 1; }
+  .stack-grid-roles .layer:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .stack-grid-roles .layer:last-child:nth-child(odd) ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 24px; }
+}
+@media (max-width: 560px) {
+  .stack-grid, .stack-grid-roles { grid-template-columns: 1fr; }
+  .stack-grid-roles .layer:last-child:nth-child(odd) ul { grid-template-columns: 1fr; }
+}
 @media (max-width: 900px) {
   .wrap { padding: 0 22px; }
   .art-hero { grid-template-columns: 1fr; gap: 32px; }

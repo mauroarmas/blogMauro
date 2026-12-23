@@ -227,69 +227,33 @@ const FORMACION_ICON = {
 
 // Un ícono por tecnología (se reusa en los chips del Hero y en la sección Stack).
 const TECH_ICON = {
-  'Node.js · NestJS · Express': IconServer,
-  'Node.js, NestJS, Express': IconServer,
-  'Python · FastAPI': IconBolt,
+  // Desarrollo
+  'Node.js, NestJS, TypeScript': IconServer,
   'Python, FastAPI': IconBolt,
-  'TypeScript': IconCode,
-  'Java · Spring': IconHex,
-  'Java, Spring Boot': IconHex,
-  'React': IconOrbit,
-  'Next.js': IconWindow,
-  'Vite': IconBolt,
-  'HTML5 · CSS3': IconCode,
-  'HTML5, CSS3, Thymeleaf, HTMX': IconCode,
-  'PostgreSQL': IconDb,
-  'PostgreSQL, MySQL': IconDb,
-  'MySQL': IconDb,
-  'MongoDB': IconDb,
-  'MongoDB, Redis': IconDb,
-  'Bases de datos relacionales (MySQL, PostgreSQL)': IconDb,
-  'Bases de datos relacionales (Mysql, PostgreSQL)': IconDb,
-  'Bases de datos no relacionales (MongoDB)': IconDb,
-  'Redis': IconBolt,
-  'ChromaDB (vectorial)': IconBraces,
-  'ChromaDB (Vector DB)': IconBraces,
-  'Prisma, Hibernate/JPA, Flyway': IconLayers,
-  'Power BI': IconDb,
-  'Redes TCP/IP': IconNetwork,
-  'Redes TCP/IP, SDN': IconNetwork,
-  'Redes TCP/IP, VLANs, SDN': IconNetwork,
-  'Cisco Packet Tracer': IconNodes,
-  'Linux (admin)': IconTerminal,
-  'Administración de Sistemas Linux': IconTerminal,
-  'Administración de Sistemas Linux y Windows Server': IconTerminal,
-  'nginx · systemd': IconServer,
-  'Nginx, systemd, Tailscale, SSH/TLS': IconServer,
-  'Proxmox VE · LXC': IconLayers,
-  'Proxmox VE, LXC': IconLayers,
-  'Docker': IconCube,
-  'Docker, OCI': IconCube,
-  'AWS': IconCloud,
-  'AWS, GCP': IconCloud,
-  'CI/CD · GitHub Actions': IconLoop,
-  'CI/CD, GitHub Actions, TrueNAS': IconLoop,
-  'n8n': IconNodes,
-  'n8n, BullMQ': IconNodes,
-  'TensorFlow / Keras, Deep Learning (CNN)': IconBolt,
-  'LangGraph · LangChain': IconLink,
-  'LangGraph, LangChain, Sistemas Multiagente': IconLink,
-  'RAG · LLM': IconBook,
-  'RAG, LLMs': IconBook,
+  'Java 21, Spring Boot 3': IconHex,
+  'React, Next.js': IconOrbit,
+  'PostgreSQL, MySQL, Redis · Testing (JUnit 5, Cypress, BDD)': IconDb,
+  // IA y Automatizaciones
+  'LangGraph, Sistemas Multiagente': IconLink,
+  'LLMs, RAG, ChromaDB': IconBook,
+  'n8n, Webhooks, Colas (BullMQ)': IconNodes,
+  'Python, TensorFlow / Keras (CNN)': IconBolt,
   'Spec-Driven Development (SDD)': IconCode,
-  'Gestión de proyectos (PMBok)': IconCheckSquare,
-  'Gestión de Proyectos (PMBOK)': IconCheckSquare,
-  'Gestión y Mejora de Procesos (Fichas de Procesos, KPIs/OKRs)': IconLoop,
-  'Scrum': IconLoop,
-  'Scrum, Jira': IconLoop,
-  'Jira': IconLayers,
-  'Postman': IconPlug,
-  'Cypress': IconTerminal,
-  'Cypress y Postman': IconTerminal,
-  'Pruebas Automatizadas, Cypress, Postman': IconTerminal,
-  'Pruebas Unitarias y E2E Automatizadas, Cypress, Postman': IconTerminal,
-  'Cucumber (BDD), JUnit 5': IconCheckSquare,
-  'Cucumber (BDD), JUnit 5, Testcontainers': IconCheckSquare,
+  // Cloud & DevOps
+  'Docker, Docker Compose': IconCube,
+  'CI/CD (GitHub Actions)': IconLoop,
+  'AWS, Google Cloud (GCP)': IconCloud,
+  'Proxmox VE, Linux': IconLayers,
+  // Redes y Soporte IT
+  'Redes TCP/IP, VLANs, Routing & Switching': IconNetwork,
+  'Linux y Windows Server (Usuarios y Permisos)': IconTerminal,
+  'Seguridad de Red (SDN, Nginx, SSH/TLS)': IconServer,
+  'Virtualización y Contenedores (Proxmox, LXC)': IconLayers,
+  // Analista Funcional, BI & Datos
+  'SQL y Modelado Relacional (PostgreSQL, MySQL)': IconDb,
+  'Power BI, KPIs y OKRs': IconWindow,
+  'Análisis Funcional y Requerimientos (BDD / SDD)': IconCheckSquare,
+  'Gestión de Proyectos y Procesos (PMBOK, Scrum, Jira)': IconLoop,
 };
 
 export function generateStaticParams() {
@@ -444,12 +408,13 @@ export default async function Home({ params }) {
           <span className="l"></span>
           <span className="c mono">{dict.sections.stackNote}</span>
         </div>
-        <div className="stack-grid">
+        <div className="stack-grid stack-grid-roles">
           {STACK_LAYERS.map((layer) => {
             const items = stack.filter((s) => s.layer === layer.key);
             if (items.length === 0) return null;
+            const spanClass = layer.span === 'half' ? ' layer-half' : ' layer-third';
             return (
-              <div className="layer" key={layer.key}>
+              <div className={`layer${spanClass}`} key={layer.key}>
                 <h3>{layer[lang] || layer.es}</h3>
                 <ul>
                   {items.map((s) => {
